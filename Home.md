@@ -1,1 +1,7 @@
-Iniciación wiki proyecto de Análisis y Diseño de Software
+# Wiki Grupo 14: Proyecto de Análisis y Diseño de Software
+
+Los elementos trabajados son los siguientes:
+
+* Objetivos y criterios de éxito
+* Actores relevantes y Diagrama de contexto
+* Modelo de dominio
