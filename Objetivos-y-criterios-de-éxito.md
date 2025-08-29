@@ -1,10 +1,10 @@
 ### **Objetivo Principal:**
 
-Se desea digitalizar todos los procesos relacionados con el producto de Préstamo de Consumo. Con esto se desea lograr mejorar el servicio al cliente, cumpliendo con los mejores estándares.
+Se desea digitalizar todos los procesos  relacionados con el producto de Préstamo de Consumo. Con esto se desea lograr mejorar el servicio al cliente, optimizando la eficiencia y la calidad del servicio.
 
 ### **Criterios para el éxito claves en relación al flujo del proceso el Préstamo:**
 
-A continuación se darán algunos de los criterios para asegurarse del éxito del proyecto, correspondiendo a los “pasos” que conforman al proceso del Préstamo: 
+A continuación se mostraran los pasos del fluljo del proceso del préstamo de consumo, los cuales deben ser realizado de forma 100% digital: 
 
 0. Campaña (Opcional): Se evalúan clientes potenciales y luego se envía un monto pre-aprobado para que el posible cliente lo acepte y comience el proceso.
 
@@ -24,14 +24,6 @@ A continuación se darán algunos de los criterios para asegurarse del éxito de
 
 8. Pago cuotas: El pago debe de hacerse a través de una reglas de pago que se definirán en su momento. El pago ha de ser realizado en un portal web de pago (como por ejemplo, Transbank)
 
-Luego de revisar los criterios o pasos necesarios para poder recrear el proceso del préstamo, se recalcará la importancia de algunos de ellos.
+Todo esto va enfocado en un buen servicio al cliente, puesto que al digitalizar el proceso se lograría recortar tiempos de esperas y disminuir la molestia que puede causar pedir un préstamo de forma física, teniendo que proveer muchos documentos segudido de grandes tiempo de espera para conocer la respuesta a la solicitud. 
 
-En la presentación sobre el caso, se mencionó la importancia de asegurar un buen servicio al cliente, puesto que al digitalizar el proceso se lograría recortar tiempos de esperas y disminuir el fastidio que puede ser pedir un préstamo de forma física, teniendo que traer muchos documentos y teniendo que esperar para poder siquiera revisar si fue aprobado o no. 
-
-La mayoría de reglas deberán ser definidas o supuestas más adelantes, debido que con ellas concretadas ya recién se podría empezar a escribir código, pues dependiendo de los supuestos que hagamos será como el nicho, las tasas por el rango de monto, la plataforma del software, entre otras.
-
-### **Conclusión**
-
-El objetivo del proyecto es aprender con un caso “ficticio” pero con implicaciones reales como trabajar en proyectos informáticos pero con el foco en el negocio, pues no será solamente escribir código y entregar un programa.
-
-El objetivo del producto es ponerse al día con sus competidores a través de la completa digitalización de su proceso (de préstamos). En repuesta a mejorar la atención al cliente. 
+La mayoría de reglas deberán ser definidas o supuestas más adelantes, debido que con ellas concretadas recién se podría empezar el desarrollo del proyecto, se deben definir el nicho, las tasas por el rango de monto, la plataforma del software, entre otras.
