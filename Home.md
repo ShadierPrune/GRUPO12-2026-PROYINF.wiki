@@ -1,7 +1,7 @@
 # Wiki Grupo 14: Proyecto de Análisis y Diseño de Software
 
-Los elementos trabajados son los siguientes:
+Los elementos trabajados para el **HITO 1** son los siguientes:
 
 * [Objetivos y criterios de éxito](Objetivos-y-criterios-de-éxito)
-* Actores relevantes y Diagrama de contexto
-* Modelo de dominio
+* [Actores relevantes y Diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)
+* [Modelo de dominio] (Modelo-de-dominio)
