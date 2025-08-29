@@ -4,7 +4,7 @@ Se desea digitalizar todos los procesos relacionados con el servicio de Préstam
 
 ### **Criterios para el éxito claves en relación al flujo del proceso el Préstamo:**
 
-A continuación se darán algunos de los criterios para asegurarse del éxito del proyecto, correspondiendo a los “pasos” que conforman al proceso del Préstamo.
+A continuación se darán algunos de los criterios para asegurarse del éxito del proyecto, correspondiendo a los “pasos” que conforman al proceso del Préstamo: 
 
 >0. Campaña (Opcional): Se evalúan clientes potenciales y luego se envía un monto pre-aprobado para que el posible cliente lo acepte y comience el proceso.
 
