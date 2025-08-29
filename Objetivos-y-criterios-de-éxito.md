@@ -1,6 +1,6 @@
 ### **Objetivo Principal:**
 
-Se desea digitalizar todos los procesos relacionados con el servicio de Préstamo. Con esto se desea lograr mejorar el servicio al cliente, cumpliendo con los mejores estándares.
+Se desea digitalizar todos los procesos relacionados con el producto de Préstamo de Consumo. Con esto se desea lograr mejorar el servicio al cliente, cumpliendo con los mejores estándares.
 
 ### **Criterios para el éxito claves en relación al flujo del proceso el Préstamo:**
 
