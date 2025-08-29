@@ -24,6 +24,6 @@ A continuación se mostraran los pasos del fluljo del proceso del préstamo de c
 
 8. Pago cuotas: El pago debe de hacerse a través de una reglas de pago que se definirán en su momento. El pago ha de ser realizado en un portal web de pago (como por ejemplo, Transbank)
 
-Todo esto va enfocado en un buen servicio al cliente, puesto que al digitalizar el proceso se lograría recortar tiempos de esperas y disminuir la molestia que puede causar pedir un préstamo de forma física, teniendo que proveer muchos documentos segudido de grandes tiempo de espera para conocer la respuesta a la solicitud. 
+Todo esto va enfocado en un buen servicio al cliente, puesto que al digitalizar el proceso se lograría recortar tiempos de esperas y disminuir la molestia que puede causar pedir un préstamo de forma física, teniendo que proveer muchos documentos seguidos de grandes tiempos de espera para conocer la respuesta a la solicitud. 
 
-La mayoría de reglas deberán ser definidas o supuestas más adelantes, debido que con ellas concretadas recién se podría empezar el desarrollo del proyecto, se deben definir el nicho, las tasas por el rango de monto, la plataforma del software, entre otras.
+La mayoría de reglas deberán ser definidas o supuestas más adelantes, debido a que con ellas concretadas recién se podría empezar el desarrollo del proyecto, se deben definir el nicho, las tasas por el rango de monto, la plataforma del software, entre otras.
