@@ -10,7 +10,7 @@ A continuación se mostraran los pasos del fluljo del proceso del préstamo de c
 
 1. Simulación: Se simulan distintos escenarios, cambiando los montos a pedir, cuanto se pagarían por ellos, en cuantos plazos, etc. Es de vital importancia pues será lo primero que verán los posibles clientes, ha de ser atractivo visualmente, detallado y creativo.
 
-2. Solicitud: El cliente debe rellenar un formulario. Debe de ser totalmente digital, pudiendo subir archivos (con la capacidad de leer imágenes, por ejemplo). Lo que se pedirá será supuesto más tarde, junto también a los criterios de admisibilidad para empezar e ir filtrando quienes puedan o no continuar el proceso.
+2. Solicitud: El cliente debe rellenar un formulario. Debe de ser totalmente digital, pudiendo subir archivos (con la capacidad de leer imágenes, utilizando la tecnología OCR). Lo que se pedirá será supuesto más tarde, junto también a los criterios de admisibilidad para empezar e ir filtrando quienes puedan o no continuar el proceso.
 
 3. Evaluación de riesgo (Scoring): A través del modelo de Scoring se asigna un puntaje de 0 a 100, para decidir a quién se aprueba o rechaza el préstamo. Para que funcione se deberá definir los criterios de evaluación de riesgo, junto a la información que se consideraŕa relevante para el scoring. Se puede haber realizado a la hora de la solicitud o con clientes potenciales.
 
