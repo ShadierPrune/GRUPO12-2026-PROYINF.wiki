@@ -1,7 +1,7 @@
 # Diagrama de contexto
 <img src="https://github.com/user-attachments/assets/a3c4bd51-8965-4b60-9ede-f8ae7d71cc72" alt="Untitled" width="900"/>
 
-## Actores relevantes
+# Actores relevantes
 - Cliente de la institución: El actor más relevante. Es quien utilizará la aplicación/sistema de créditos de consumo con el fin de simular o solicitar un crédito en la institución financiera.
 - Sistema de préstamos de la institución: Cuando se acepta una solicitud de crédito, se debe activar y registrar en el sistema de préstamos de la institución.
 - Sistema de evaluación de riesgo: Es el encargado de aceptar o rechazar la solicitud en base al riesgo que supondría aprobarla. Analiza los antecedentes financieros del cliente, otorgándole un puntaje (scoring). También se consideran factores como el porcentaje del sueldo del cliente que correspondería al monto de las cuotas.
