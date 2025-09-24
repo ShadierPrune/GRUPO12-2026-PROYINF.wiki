@@ -1,5 +1,5 @@
 # Diagrama de contexto
-<img src="https://github.com/user-attachments/assets/a3c4bd51-8965-4b60-9ede-f8ae7d71cc72" alt="Untitled" width="900"/>
+<img src="https://github.com/user-attachments/assets/3ed56696-3ff4-45f0-ad4f-87957f42b7cc" alt="Untitled" width="900"/>
 
 # Actores relevantes
 - Cliente de la institución: El actor más relevante. Es quien utilizará la aplicación/sistema de créditos de consumo con el fin de simular o solicitar un crédito en la institución financiera.
