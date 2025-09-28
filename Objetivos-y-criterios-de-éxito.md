@@ -32,16 +32,9 @@ La mayoría de reglas deberán ser definidas o supuestas más adelantes, debido 
 
 Criterios más específicos y generales no solo del proceso como tal, sino del resultado:
 
-\begin{itemize}
-    \item Que no sea necesario ir presencialmente a tomar un préstamo, pudiendo tomarlo desde cualquier lado con acceso a internet.
-    \item Que su SLA de aprobación de un préstamo sea reducido sustancialmente, por ejemplo, que pase de 1 semana a 2 días o menos. De forma que no se quede atrás en comparación con su competencia.
-    \item Que no sea necesario completar todo el formulario de forma escrita, pudiendo subir imágenes y que la información de estas sea absorbida.
-    
-\end{itemize}
-
-Que no sea necesario ir presencialmente a tomar un préstamo, pudiendo tomarlo desde cualquier lado con acceso a internet.
-Que su SLA de aprobación de un préstamo sea reducido sustancialmente, por ejemplo, que pase de 1 semana a 2 días o menos. De forma que no se quede atrás en comparación con su competencia.
-Que no sea necesario completar todo el formulario de forma escrita, pudiendo subir imágenes y que la información de estas sea absorbida.
+*Que no sea necesario ir presencialmente a tomar un préstamo, pudiendo tomarlo desde cualquier lado con acceso a internet.
+*Que su SLA de aprobación de un préstamo sea reducido sustancialmente, por ejemplo, que pase de 1 semana a 2 días o menos. De forma que no se quede atrás en comparación con su competencia.
+*Que no sea necesario completar todo el formulario de forma escrita, pudiendo subir imágenes y que la información de estas sea absorbida.
 
 
 ### **Conclusión**
