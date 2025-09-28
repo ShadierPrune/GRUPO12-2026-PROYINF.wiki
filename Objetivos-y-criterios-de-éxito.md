@@ -1,6 +1,8 @@
-### **Objetivo Principal:**
+### **Objetivos**
 
 Se desea digitalizar todos los procesos  relacionados con el producto de Préstamo de Consumo. Con esto se desea lograr mejorar el servicio al cliente, optimizando la eficiencia y la calidad del servicio.
+ 
+Además desean poder crecer y recuperar su participación en el mercado, intentando no quedar muy por detrás de la competencia. Y finalmente, facilitar la auto atención de los clientes a través de los canales digitales utilizados, como podría ser una web o una aplicación.
 
 ### **Criterios para el éxito claves en relación al flujo del proceso el Préstamo:**
 
@@ -27,3 +29,21 @@ A continuación se mostraran los pasos del fluljo del proceso del préstamo de c
 Todo esto va enfocado en un buen servicio al cliente, puesto que al digitalizar el proceso se lograría recortar tiempos de esperas y disminuir la molestia que puede causar pedir un préstamo de forma física, teniendo que proveer muchos documentos seguidos de grandes tiempos de espera para conocer la respuesta a la solicitud. 
 
 La mayoría de reglas deberán ser definidas o supuestas más adelantes, debido a que con ellas concretadas recién se podría empezar el desarrollo del proyecto, se deben definir el nicho, las tasas por el rango de monto, la plataforma del software, entre otras.
+
+Criterios más específicos y generales no solo del proceso como tal, sino del resultado:
+
+\begin{itemize}
+    \item Que no sea necesario ir presencialmente a tomar un préstamo, pudiendo tomarlo desde cualquier lado con acceso a internet.
+    \item Que su SLA de aprobación de un préstamo sea reducido sustancialmente, por ejemplo, que pase de 1 semana a 2 días o menos. De forma que no se quede atrás en comparación con su competencia.
+    \item Que no sea necesario completar todo el formulario de forma escrita, pudiendo subir imágenes y que la información de estas sea absorbida.
+    
+\end{itemize}
+
+Que no sea necesario ir presencialmente a tomar un préstamo, pudiendo tomarlo desde cualquier lado con acceso a internet.
+Que su SLA de aprobación de un préstamo sea reducido sustancialmente, por ejemplo, que pase de 1 semana a 2 días o menos. De forma que no se quede atrás en comparación con su competencia.
+Que no sea necesario completar todo el formulario de forma escrita, pudiendo subir imágenes y que la información de estas sea absorbida.
+
+
+### **Conclusión**
+
+El objetivo principal del producto es ponerse al día con sus competidores a través de la completa digitalización de su proceso (de préstamos). En repuesta a mejorar la atención al cliente.
