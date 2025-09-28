@@ -8,4 +8,4 @@ Los elementos trabajados para el **HITO 1** son los siguientes:
 
 Los elementos trabajados para el **HITO 2** son los siguientes:
 
-* [Historias de usuario]
+* [Diagramas de Secuencia](Diagramas-de-Secuencia)
