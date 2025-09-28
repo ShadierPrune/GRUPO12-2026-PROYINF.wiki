@@ -30,12 +30,13 @@ Todo esto va enfocado en un buen servicio al cliente, puesto que al digitalizar 
 
 La mayoría de reglas deberán ser definidas o supuestas más adelantes, debido a que con ellas concretadas recién se podría empezar el desarrollo del proyecto, se deben definir el nicho, las tasas por el rango de monto, la plataforma del software, entre otras.
 
-Criterios más específicos y generales no solo del proceso como tal, sino del resultado:
+Criterios más específicos y generales no solo del proceso como tal, sino del resultado, considerando además como medirlos:
 
 * Que no sea necesario ir presencialmente a tomar un préstamo, pudiendo tomarlo desde cualquier lado con acceso a internet.
 * Que su SLA de aprobación de un préstamo sea reducido sustancialmente, por ejemplo, que pase de 1 semana a 2 días o menos. De forma que no se quede atrás en comparación con su competencia.
 * Que no sea necesario completar todo el formulario de forma escrita, pudiendo subir imágenes y que la información de estas sea absorbida.
 
+Para demostrar que cada uno de ellos es medible habría que probar si funciona o no lo mencionado y con eso resulta bastante obvio si llega a ser medible o no, si quiero revisar si puedo tomar o no el préstamo en línea sería cosa de mostrar que se puede, luego mostrar que se ha reducido el tiempo de aceptación en comparación a antes y que a la hora de rellenar el formulario pertinente de la solicitud no sea necesario rellenar solamente con texto.
 
 ### **Conclusión**
 
