@@ -1,4 +1,4 @@
-Diagrama de secuencia para historia de usuario HU01: Simulación de préstamo
+Diagrama de secuencia para la historia de usuario HU01: Simulación de préstamo
 
 Representa el escenario en el que el usuario ingresa todos los parámetros de forma correcta y todos son validos, por lo que el sistema realiza la simulación y se la muestra al usuario de forma correcta.
 
