@@ -31,7 +31,7 @@ Criterio 3
 
 # 4. Valor de la HU para el negocio
 
-El valor aportado por esta Historia de Usuario está relacionada con la digitalización de los procesos correspondientes para el Préstamo de Consumo. Esta HU presenta un requisito para que el sistema cumpla con los objetivos planteados anteriormente.
+El valor aportado por esta Historia de Usuario está relacionada con la digitalización de los procesos correspondientes para el Préstamo de Consumo. Esta HU presenta un requisito para que el sistema cumpla con los objetivos planteados anteriormente. El cliente especificó que esperaba esta funcionalidad.
 
 # 5. Diagrama de Secuencia
 
