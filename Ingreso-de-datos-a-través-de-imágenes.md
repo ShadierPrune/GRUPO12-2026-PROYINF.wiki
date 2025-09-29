@@ -1,34 +1,34 @@
-1. Título de la Historia: Ingreso de datos a través de imágenes
+# Título de la Historia: Ingreso de datos a través de imágenes
 
-2. Descripción: 
+# 1. Descripción: 
 
-Como: Cliente
+- **Como**: Cliente
 
-Quiero: Poder ingresar datos a través de imágenes en los formularios
+- **Quiero**: Poder ingresar datos a través de imágenes en los formularios
 
-Para: No escribir toda la información a mano y perder tiempo
+- **Para**: No escribir toda la información a mano y perder tiempo
 
-3. Conversación:
+# 2. Conversación:
 
-En caso de lectura errónea, que se pida volver a sacar fotografía.
+- En caso de lectura errónea, que se pida volver a sacar fotografía.
 
-4. Criterios de Aceptación:
+# 3. Criterios de Aceptación:
 
 4.1
-Dado: Un cliente cuyas imágenes no son leídas bien,
-Cuando: está completando el formulario de la solicitud,
-Entonces: el sistema deberá pedir que reenvie la imagen.
+- **Dado**: Un cliente cuyas imágenes no son leídas bien,
+- **Cuando**: está completando el formulario de la solicitud,
+- **Entonces**: el sistema deberá pedir que reenvie la imagen.
 
 4.2
-Dado: Un cliente que envía la imagen de cierto documento,
-Cuando: está completando el formulario de la solicitud,
-Entonces: el sistema actualiza el formulario, mostrándole la información recuperada de la imágen del documento.
+- **Dado**: Un cliente que envía la imagen de cierto documento,
+- **Cuando**: está completando el formulario de la solicitud,
+- **Entonces**: el sistema actualiza el formulario, mostrándole la información recuperada de la imágen del documento.
 
 4.3 
-Dado: Un cliente que no puede sacar fotografías,
-Cuando: está completando el formulario de la solicitud,
-Entonces: el sistema permite completar el formulario rellenando los campos con texto.
+- **Dado**: Un cliente que no puede sacar fotografías,
+- **Cuando**: está completando el formulario de la solicitud,
+- **Entonces**: el sistema permite completar el formulario rellenando los campos con texto.
 
-5. Valor de la HU para el negocio
+# 4. Valor de la HU para el negocio
 
 El valor aportado por esta Historia de Usuario está relacionada con la digitalización de los procesos correspondientes para el Préstamo de Consumo. Esta HU presenta un requisito para que el sistema cumpla con los objetivos planteados anteriormente.
