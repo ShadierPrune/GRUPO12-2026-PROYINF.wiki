@@ -14,17 +14,17 @@
 
 # 3. Criterios de Aceptación:
 
-4.1
+Criterio 1
 - **Dado**: Un cliente cuyas imágenes no son leídas bien,
 - **Cuando**: está completando el formulario de la solicitud,
 - **Entonces**: el sistema deberá pedir que reenvie la imagen.
 
-4.2
+Criterio 2
 - **Dado**: Un cliente que envía la imagen de cierto documento,
 - **Cuando**: está completando el formulario de la solicitud,
 - **Entonces**: el sistema actualiza el formulario, mostrándole la información recuperada de la imágen del documento.
 
-4.3 
+Criterio 3
 - **Dado**: Un cliente que no puede sacar fotografías,
 - **Cuando**: está completando el formulario de la solicitud,
 - **Entonces**: el sistema permite completar el formulario rellenando los campos con texto.
