@@ -17,3 +17,7 @@ Dado que el puntaje está por debajo del mínimo requerido para realizar el pré
 ## 3. Valor de la HU para el negocio:
 
 La historia de usuario es importante porque el determinar si aprobar o rechazar la solicitud a través del scoring permite que los clientes no se sobreendeuden, midiendo la capacidad de pago del solicitante y asegurándose que el monto de pago lo pueda cubrir. Además, previene que posibles clientes morosos puedan recibir préstamos, reduciendo el riego de la institución.
+
+## 4. Diagrama de secuencia:
+
+<img width="1040" height="940" alt="Evaluación de riesgo (1)" src="https://github.com/user-attachments/assets/1f564600-313e-4b51-9cbe-4b6fe9e21710" />
