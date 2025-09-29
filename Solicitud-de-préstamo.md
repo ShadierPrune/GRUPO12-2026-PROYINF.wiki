@@ -28,5 +28,5 @@
 
 ## 3. Diagrama de secuencia:
 
-<img width="1600" height="1235" alt="image" src="https://github.com/user-attachments/assets/26928f13-460a-43e9-a46d-b13d9ad5e5f0" />
+<img width="1200" height="935" alt="image" src="https://github.com/user-attachments/assets/26928f13-460a-43e9-a46d-b13d9ad5e5f0" />
 
