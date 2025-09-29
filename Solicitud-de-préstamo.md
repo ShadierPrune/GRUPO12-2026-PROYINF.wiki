@@ -28,5 +28,7 @@
 
 ## 3. Diagrama de secuencia:
 
+Escenario: El usuario quiere pedir un préstamo, rellenando todos los campos correctamente.
+
 <img width="1200" height="935" alt="image" src="https://github.com/user-attachments/assets/26928f13-460a-43e9-a46d-b13d9ad5e5f0" />
 
