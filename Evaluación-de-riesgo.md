@@ -20,4 +20,4 @@ La historia de usuario es importante porque el determinar si aprobar o rechazar 
 
 ## 4. Diagrama de secuencia:
 
-<img width="1040" height="940" alt="Evaluación de riesgo (1)" src="https://github.com/user-attachments/assets/1f564600-313e-4b51-9cbe-4b6fe9e21710" />
+<img width="1040" height="840" alt="Evaluación de riesgo (1)" src="https://github.com/user-attachments/assets/1f564600-313e-4b51-9cbe-4b6fe9e21710" />
