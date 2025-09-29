@@ -35,4 +35,4 @@ El valor aportado por esta Historia de Usuario está relacionada con la digitali
 
 # 5. Diagrama de Secuencia
 
-...
+![HU análisis y diseño de software](https://github.com/user-attachments/assets/5b4b0bfd-9e57-42b8-b362-4349b86420d6)
