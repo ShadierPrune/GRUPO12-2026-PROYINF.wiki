@@ -25,4 +25,4 @@ La historia de usuario es importante porque el determinar si aprobar o rechazar 
 
 Escenario: Funciona todo de forma correcta
 
-<img width="1040" height="840" alt="Evaluación de riesgo (1)" src="https://github.com/user-attachments/assets/1f564600-313e-4b51-9cbe-4b6fe9e21710" />
+<img width="1432" height="860" alt="Evaluación de riesgo (2)" src="https://github.com/user-attachments/assets/3e162f6b-e987-401d-966a-aa3ad6a19496" />
