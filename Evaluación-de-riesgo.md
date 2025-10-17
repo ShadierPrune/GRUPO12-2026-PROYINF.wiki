@@ -2,17 +2,20 @@
 
 ## 1. Descripción:
 
-- Como sistema de evaluación de riesgo
-- Quiero recibir la solicitud y calcular su scoring
-- Para determinar si aprobarla o rechazarla.
+- Como cliente
+- Quiero solicitar un crédito y recibir un resultado automático basado en un scoring de riesgo
+- Para saber si mi solicitud fue aprobada.
 
 ## 2. Criterios de aceptación:
 
 ### Criterio 1:
-Dado la solicitud enviada y datos sobre el cliente, cuando el sistema la procesa, entonces se produce un resultado de 0 a 100 (scoring) y devuelve el resultado (aprobado/rechazado) a la plataforma.
+Dado la solicitud enviada y datos sobre el cliente, cuando el sistema evalúa el riesgo, entonces se produce un resultado numérico de 0 a 100 (scoring).
 
 ### Criterio 2:
-Dado que el puntaje está por debajo del mínimo requerido para realizar el préstamo, cuando el sistema genera el resultado, entonces la solicitud queda en estado “rechazada” y se registra la razón de rechazo.
+Dado un puntaje mínimo requerido para realizar el préstamo, cuando el sistema genera el resultado y este es menor al mínimo, entonces la solicitud queda en estado “rechazada” y se registra la razón de rechazo.
+
+### Criterio 3:
+Dado un puntaje mínimo requerido para realizar el préstamo, cuando el sistema genera el resultado y este es igual o mayor al mínimo, entonces la solicitud queda en estado "aprobada".
 
 ## 3. Valor de la HU para el negocio:
 
