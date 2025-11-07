@@ -16,6 +16,6 @@ a
 
 Para el HITO 3:
 
--...
+-Se añadió el NavBar.
 
 
