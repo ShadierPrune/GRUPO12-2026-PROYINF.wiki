@@ -12,7 +12,7 @@ Los elementos trabajados para el **HITO 2** son los siguientes:
 
 Los elementos trabajados para el **HITO 4** son los siguientes:
 
-*[Servicios](Servicios)
+* [Servicios](Servicios)
 
 La documentación de las correcciones hechas a partir de observaciones previas se pueden ver en la siguiente pestaña:
 
