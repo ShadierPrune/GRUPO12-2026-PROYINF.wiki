@@ -1,4 +1,4 @@
-## API OCR
+# API OCR
 
 Se utiliza la API Document AI de Google Cloud para el OCR.
 
@@ -32,7 +32,7 @@ const encodedImage = fileBuffer.toString('base64');
 const datosExtraidos = await quickstart(encodedImage, mimeType);
 ```
 
-## API-SIMULACIÓN:
+# API-SIMULACIÓN:
 
 Centraliza la lógica de amortización y tarifación del crédito. Su función es recibir los parámetros deseados por el cliente, como el monto, el plazo y la tasa; y devuelve los resultados del cálculo financiero.
 
