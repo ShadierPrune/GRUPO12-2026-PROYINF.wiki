@@ -9,8 +9,8 @@ Por ahora solo cuenta con una función, que es para obtener los datos de la pars
 quickstart(encodedImage, mimeType)
 
 ### Parámetros: 
-- encodedImage: La imagen/documento codificado en base 64.
-- mimeType: El tipo de archivo, debido al uso de la API de Google, solo soporta PDF, GIF, TIFF, JPEG, PNG, BMP y WEBP, con un peso máximo de 20 MB.
+- **encodedImage**: La imagen/documento codificado en base 64.
+- **mimeType**: El tipo de archivo, debido al uso de la API de Google, solo soporta PDF, GIF, TIFF, JPEG, PNG, BMP y WEBP, con un peso máximo de 20 MB.
 
 ### Retorno
 
