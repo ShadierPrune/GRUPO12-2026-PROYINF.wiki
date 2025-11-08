@@ -7,7 +7,7 @@ Por ahora solo cuenta con una función, que es para obtener los datos de la pars
 - Ruta: /ocr
 - Temporalmente está en el puerto 3000
 
-##**quickstart**(encodedImage, mimeType)
+## **quickstart**(encodedImage, mimeType)
 
 ### Parámetros: 
 - **encodedImage**: La imagen/documento codificado en base 64.
