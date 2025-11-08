@@ -4,7 +4,10 @@ Se utiliza la API Document AI de Google Cloud para el OCR.
 
 Por ahora solo cuenta con una función, que es para obtener los datos de la parsona a través de una foto del carnet:
 
-**quickstart**(encodedImage, mimeType)
+- Ruta: /ocr
+- Temporalmente está en el puerto 3000
+
+##**quickstart**(encodedImage, mimeType)
 
 ### Parámetros: 
 - **encodedImage**: La imagen/documento codificado en base 64.
