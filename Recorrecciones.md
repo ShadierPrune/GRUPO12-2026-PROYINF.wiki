@@ -18,4 +18,6 @@ Para el HITO 3:
 
 - Se añadió el NavBar.
 
+- Se añadió la sección de recorrecciones.
+
 
