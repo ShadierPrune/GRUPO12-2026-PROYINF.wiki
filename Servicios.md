@@ -33,3 +33,31 @@ const encodedImage = fileBuffer.toString('base64');
 //Llamamos la funcion del OCR
 const datosExtraidos = await quickstart(encodedImage, mimeType);
 ```
+
+## API-SIMULACIÓN:
+
+Centraliza la lógica de amortización y tarifación del crédito. Su función es recibir los parámetros deseados por el cliente, como el monto, el plazo y la tasa; y devuelve los resultados del cálculo financiero.
+
+## ENDPOINT Simular Crédito
+
+* Ruta: /api/v1/simulacion
+* Método: POST
+* Tipo de acceso: Público (sin autenticación requerida para la simulación)
+* Puerto Externo: 4000 (Configurado en docker-compose.yml)
+
+### Parámetros:
+
+El cliente (Frontend) debe enviar un objeto JSON con los parámetros seleccionados en la interfaz.
+
+* monto: Monto principal del préstamo solicitado (en CLP).
+* plazo: Número total de cuotas (meses) para el pago.
+* taza: tasa de interés mensual nominal (ej. 1.5 es 1.5%).
+
+### retorno:
+
+La API devuelve los resultados del cálculo, incluyendo un identificador único para la transacción.
+
+* id_simulacion: ID único de la simulación generada. Esto es **crucial** para vincular esta simulación con la posterior Solicitud de Crédito.
+* cuota_mensual: Valor de la cuota mensual calculada (redondeado).
+* total_pagado: Costo total final del crédito (monto + intereses).
+* intereses_totales: Monto total de intereses pagados durante el plazo.
