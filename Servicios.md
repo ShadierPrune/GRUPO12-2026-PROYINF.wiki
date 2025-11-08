@@ -1,8 +1,6 @@
-En esta página se deberá documentar la forma en que se utilizará la API (en el contexto del escenario relevante identificado en la realización del prototipo).
-
 ## API OCR
 
-La API para OCR utiliza la API Document AI de Google Cloud para el OCR.
+Se utiliza la API Document AI de Google Cloud para el OCR.
 
 Por ahora solo cuenta con una función, que es para obtener los datos de la parsona a través de una foto del carnet:
 
@@ -53,7 +51,7 @@ El cliente (Frontend) debe enviar un objeto JSON con los parámetros seleccionad
 * plazo: Número total de cuotas (meses) para el pago.
 * taza: tasa de interés mensual nominal (ej. 1.5 es 1.5%).
 
-### retorno:
+### Retorno:
 
 La API devuelve los resultados del cálculo, incluyendo un identificador único para la transacción.
 
