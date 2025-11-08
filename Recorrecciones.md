@@ -18,6 +18,9 @@ Para el HITO 3:
 
 - Se añadió el NavBar.
 
+- Se eliminó el node_modules.
+
 - Se añadió la sección de recorrecciones.
+
 
 
