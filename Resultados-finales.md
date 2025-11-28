@@ -3,7 +3,7 @@
 <table>
   <tr>
     <th></th>
-    <th align="center">HU01</th>
+    <th align="center">HU01: Simulación de préstamo</th>
     <th align="center">HU02</th>
     <th align="center">HU03</th>
     <th align="center">HU04</th>
