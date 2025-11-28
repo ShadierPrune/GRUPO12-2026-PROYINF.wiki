@@ -10,7 +10,7 @@
   </tr>
 
   <tr>
-    <th align="left">Funcionalidad 1: Descripción ...</th>
+    <th align="left">Funcionalidad 1: Simulación</th>
     <td align="center">fila1</td>
     <td align="center">fila1</td>
     <td align="center">fila1</td>
@@ -20,7 +20,7 @@
   </tr>
 
   <tr>
-    <th align="left">Funcionalidad 2:</th>
+    <th align="left">Funcionalidad 2: Firma digital</th>
     <td align="center"></td>
     <td align="center">x</td>
     <td align="center">x</td>
