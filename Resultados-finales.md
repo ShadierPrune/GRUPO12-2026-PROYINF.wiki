@@ -10,63 +10,63 @@
   </tr>
 
   <tr>
-    <th align="left">Funcionalidad 1:</th>
+    <th align="left">Funcionalidad 1: Descripción ...</th>
     <td align="center">x</td>
-    <td align="center">20</td>
-    <td align="center">20</td>
-    <td align="center">20</td>
-    <td align="center">20</td>
-    <td align="center">20</td>
+    <td align="center">x</td>
+    <td align="center">x</td>
+    <td align="center">x</td>
+    <td align="center">x</td>
+    <td align="center">x</td>
   </tr>
 
   <tr>
     <th align="left">Funcionalidad 2:</th>
     <td align="center"></td>
-    <td align="center">20</td>
-    <td align="center">20</td>
-    <td align="center">20</td>
-    <td align="center">20</td>
-    <td align="center">20</td>
+    <td align="center">x</td>
+    <td align="center">x</td>
+    <td align="center">x</td>
+    <td align="center">x</td>
+    <td align="center">x</td>
   </tr>
 
   <tr>
     <th align="left">Funcionalidad 3:</th>
     <td align="center"></td>
-    <td align="center">20</td>
-    <td align="center">20</td>
-    <td align="center">20</td>
-    <td align="center">20</td>
-    <td align="center">20</td>
+    <td align="center">x</td>
+    <td align="center">x</td>
+    <td align="center">x</td>
+    <td align="center">x</td>
+    <td align="center">x</td>
   </tr>
 
   <tr>
     <th align="left">Funcionalidad 4:</th>
     <td align="center"></td>
-    <td align="center">20</td>
-    <td align="center">20</td>
-    <td align="center">20</td>
-    <td align="center">20</td>
-    <td align="center">20</td>
+    <td align="center">x</td>
+    <td align="center">x</td>
+    <td align="center">x</td>
+    <td align="center">x</td>
+    <td align="center">x</td>
   </tr>
 
   <tr>
     <th align="left">Funcionalidad 5:</th>
     <td align="center"></td>
-    <td align="center">20</td>
-    <td align="center">20</td>
-    <td align="center">20</td>
-    <td align="center">20</td>
-    <td align="center">20</td>
+    <td align="center">x</td>
+    <td align="center">x</td>
+    <td align="center">x</td>
+    <td align="center">x</td>
+    <td align="center">x</td>
   </tr>
 
   <tr>
     <th align="left">Funcionalidad 6:</th>
     <td align="center"></td>
-    <td align="center">20</td>
-    <td align="center">20</td>
-    <td align="center">20</td>
-    <td align="center">20</td>
-    <td align="center">20</td>
+    <td align="center">x</td>
+    <td align="center">x</td>
+    <td align="center">x</td>
+    <td align="center">x</td>
+    <td align="center">x</td>
   </tr>
 </table>
 
