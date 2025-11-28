@@ -4,11 +4,11 @@
   <tr>
     <th></th>
     <th align="center">HU01: Simulación de préstamo</th>
-    <th align="center">HU02</th>
-    <th align="center">HU03</th>
-    <th align="center">HU04</th>
-    <th align="center">HU05</th>
-    <th align="center">HU06</th>
+    <th align="center">HU02: Solicitud del préstamo</th>
+    <th align="center">HU03: Evaluación de riesgo</th>
+    <th align="center">HU04: Ingreso de datos a través de imágenes</th>
+    <th align="center">HU05: Firma digital </th>
+    <th align="center">HU06: Guardar simulación</th>
   </tr>
 
   <tr>
