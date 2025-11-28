@@ -48,26 +48,7 @@
     <td align="center">x</td>
     <td align="center">x</td>
   </tr>
-
-  <tr>
-    <th align="left">Funcionalidad 5:</th>
-    <td align="center"></td>
-    <td align="center">x</td>
-    <td align="center">x</td>
-    <td align="center">x</td>
-    <td align="center">x</td>
-    <td align="center">x</td>
-  </tr>
-
-  <tr>
-    <th align="left">Funcionalidad 6:</th>
-    <td align="center"></td>
-    <td align="center">x</td>
-    <td align="center">x</td>
-    <td align="center">x</td>
-    <td align="center">x</td>
-    <td align="center">x</td>
-  </tr>
 </table>
 
 ### ¿Fue un éxito el proyecto?
+
