@@ -22,5 +22,8 @@ Para el HITO 3:
 
 - Se añadió la sección de recorrecciones.
 
+Para el HITO 4:
+
+- Se arregló la Historia de Usuario número 6 "Guardar simulación"
 
 
