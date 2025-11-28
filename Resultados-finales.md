@@ -1,5 +1,11 @@
 ### Aspectos que lograron ser trabajados
 
+adadadad
+adadadad
+adadadad
+adadadada
+dad
+
 
 ### Matriz de trazabilidad
 
@@ -59,3 +65,4 @@
 
 ### ¿Fue un éxito el proyecto?
 
+dadadada
