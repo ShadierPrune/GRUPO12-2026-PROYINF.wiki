@@ -11,43 +11,45 @@
 
   <tr>
     <th align="left">Funcionalidad 1: Simulación</th>
-    <td align="center">fila1</td>
-    <td align="center">fila1</td>
-    <td align="center">fila1</td>
-    <td align="center">fila1</td>
-    <td align="center">fila1</td>
-    <td align="center">fila1</td>
-  </tr>
-
-  <tr>
-    <th align="left">Funcionalidad 2: Firma digital</th>
+    <td align="center">x</td>
     <td align="center"></td>
-    <td align="center">x</td>
-    <td align="center">x</td>
-    <td align="center">x</td>
-    <td align="center">x</td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
     <td align="center">x</td>
   </tr>
 
   <tr>
-    <th align="left">Funcionalidad 3:</th>
+    <th align="left">Funcionalidad 2: Solicitud de Préstamo</th>
     <td align="center"></td>
     <td align="center">x</td>
+    <td align="center"></td>
     <td align="center">x</td>
-    <td align="center">x</td>
-    <td align="center">x</td>
-    <td align="center">x</td>
+    <td align="center"></td>
+    <td align="center"></td>
   </tr>
 
   <tr>
-    <th align="left">Funcionalidad 4:</th>
+    <th align="left">Funcionalidad 3: Firma digital</th>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
     <td align="center"></td>
     <td align="center">x</td>
-    <td align="center">x</td>
-    <td align="center">x</td>
-    <td align="center">x</td>
-    <td align="center">x</td>
+    <td align="center"></td>
   </tr>
+
+  <tr>
+    <th align="left">Funcionalidad 4: Scoring</th>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center">x</td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+  </tr>
+
+  
 </table>
 
 ### ¿Fue un éxito el proyecto?
