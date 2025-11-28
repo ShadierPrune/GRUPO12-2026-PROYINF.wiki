@@ -11,12 +11,12 @@
 
   <tr>
     <th align="left">Funcionalidad 1: Descripción ...</th>
-    <td align="center">x</td>
-    <td align="center">x</td>
-    <td align="center">x</td>
-    <td align="center">x</td>
-    <td align="center">x</td>
-    <td align="center">x</td>
+    <td align="center">fila1</td>
+    <td align="center">fila1</td>
+    <td align="center">fila1</td>
+    <td align="center">fila1</td>
+    <td align="center">fila1</td>
+    <td align="center">fila1</td>
   </tr>
 
   <tr>
