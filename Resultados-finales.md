@@ -1,10 +1,11 @@
 ### Aspectos que lograron ser trabajados
 
-adadadad
-adadadad
-adadadad
-adadadada
-dad
+- Se logró trabajar en conjunto con la base de datos
+- Se logró simular la conexión con un Buró de Crédito para realizar el calculo del scoring según una formula propia.
+- Se logró realizar el frontend relacionado con la simulación de cŕedito.
+- Se logró conexión con API externa de Google para el OCR.
+- Se logró crear vistas para los formularios de la solicitud de crédito.
+- Se logró implementar un sistema de Login/Register
 
 
 ### Matriz de trazabilidad
@@ -65,4 +66,4 @@ dad
 
 ### ¿Fue un éxito el proyecto?
 
-dadadada
+El proyecto sin duda no está terminado, pero hemos logrado construir una arquitectura de software sólida y funcional basada en microservicios. Hemos sido capaces de integrar tecnologías complejas (Docker, PostgreSQL, Node.js y APIs externas de Inteligencia Artificial) en un sistema coherente que se comunica eficazmente entre sí. Más allá de las funcionalidades pendientes, el verdadero éxito radica en el profundo aprendizaje técnico adquirido al resolver desafíos de orquestación, integración de bases de datos y lógica de negocio, cumpliendo así con el objetivo de la experiencia: transformar conceptos teóricos en una solución práctica.
