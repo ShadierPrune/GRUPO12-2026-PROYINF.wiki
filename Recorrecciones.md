@@ -25,5 +25,6 @@ Para el HITO 3:
 Para el HITO 4:
 
 - Se arregló la Historia de Usuario número 6 "Guardar simulación"
+- Se añadieron las labels para mostrar el progreso de las Historias de Usuario
 
 
