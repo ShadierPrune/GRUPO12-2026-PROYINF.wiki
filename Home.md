@@ -1,3 +1,9 @@
-Para tener contexto de este proyecto se tiene la wiki, donde se documentó lo que se había realizado.
+Se documentó la parte inicial del proyecto en la wiki cuando el grupo fue el grupo 14.
 
 Wiki Grupo 14: [Proyecto de Análisis y Diseño de Software](ProyectoPasado)
+
+# Wiki Grupo 12: Proyecto de Ingeniería de Software
+
+Los elementos trabajados para el **HITO 1** son los siguientes:
+
+* [Autoevaluación del estado del proyecto](Alphas)
