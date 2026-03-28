@@ -6,3 +6,9 @@
 | HU04 | Como cliente, quiero poder ingresar datos a través de imágenes en los formularios, para no escribir toda la información a mano y perder tiempo | Parcialmente implementado | Módulos ocr-api y ocr-service en el repositorio | Infraestructura OCR presente para cédulas de identidad pero falta integrarlo en el formulario. |
 | HU05 | Como cliente con un crédito aprobado, quiero poder firmar de forma digital, para poder aceptar el crédito, evitando tener que ir a alguna sucursal de forma presencial. | Parcialmente implementado | Firma en proceso; sección ya creada en el frontend, implementación pendiente. | Falta implementar con que se va a realizar la firma digital |
 | HU06 | Como posible cliente, quiero poder guardar mis simulaciones, para así, si llegase a preferir una simulación anterior, pueda volver a cargarla y continuar el proceso de solicitud del prestamos. | Parcialmente implementado | Video Hito 5 muestra historial de simulaciones: | Ya se pueden guardar simulaciones |
+
+El desarrollo del producto muestra un avance significativo en relación con los objetivos planteados, especialmente en la digitalización del proceso de préstamo. Funcionalidades clave como la simulación de créditos (HU01) y el almacenamiento de simulaciones (HU06) permiten mejorar la experiencia del cliente desde las primeras etapas del proceso; mientras la simulación (HU01) ya se encuentra implementada, el almacenamiento de simulaciones (HU06) está casi completo.
+
+Por otro lado, etapas críticas como la solicitud, el scoring, el uso de OCR y la firma digital (HU02–HU05) se encuentran parcialmente implementadas, lo que indica que el flujo completo aún no está totalmente digitalizado.
+
+En consecuencia, si bien no se cumple completamente el objetivo de un proceso 100% digital, el sistema ya cubre aspectos fundamentales que contribuyen a mejorar la experiencia del cliente, acercándose de manera progresiva a los objetivos definidos.
