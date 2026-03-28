@@ -7,7 +7,7 @@ Wiki Grupo 14: [Proyecto de Análisis y Diseño de Software](ProyectoPasado)
 Los elementos trabajados para el **HITO 1** son los siguientes:
 
 * [Alphas](Alphas)
-* [Revisión Historias de Usuarios](Revisión-Historias-de-Usuarios)
+* [Revisión Historias de Usuarios y Cumplimiento de objetivos](Revisión-Historias-de-Usuarios-y-Cumplimiento-de-objetivos)
 * [Alphas Prioritarios](Alpha-Prioritarios)
 
 
