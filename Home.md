@@ -10,6 +10,8 @@ Los elementos trabajados para el **HITO 1** son los siguientes:
 * [Revisión Historias de Usuarios y Cumplimiento de objetivos](Revisión-Historias-de-Usuarios-y-Cumplimiento-de-objetivos)
 * [Alphas Prioritarios](Alpha-Prioritarios)
 
+Los elementos trabajados para el **HITO 2** son los siguientes:
+* [Tablero](Tablero)
 
 
 La documentación de las correcciones hechas a partir de observaciones previas se pueden ver en la siguiente pestaña:
