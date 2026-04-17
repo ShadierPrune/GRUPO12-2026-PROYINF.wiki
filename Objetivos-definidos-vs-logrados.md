@@ -6,7 +6,7 @@ Además desean poder crecer y recuperar su participación en el mercado, intenta
 
 ### **Criterios para el éxito claves en relación al flujo del proceso el Préstamo:**
 
-A continuación se mostraran los pasos del flujo del proceso del préstamo de consumo, los cuales deben ser realizado de forma 100% digital, para mayor detalle sobre cada criterio ir a la pagina [Objetivos y criterios de éxito](Objetivos y criterios de éxito) : 
+A continuación se mostraran los pasos del flujo del proceso del préstamo de consumo, los cuales deben ser realizado de forma 100% digital, para mayor detalle sobre cada criterio ir a la pagina [Objetivos y criterios de éxito](Objetivos-y-criterios-de-éxito) : 
 
 0. Campaña (Opcional):
 
