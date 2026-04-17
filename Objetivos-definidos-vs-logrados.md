@@ -33,7 +33,7 @@ Criterios más específicos y generales no solo del proceso como tal, sino del r
 * Que su SLA de aprobación de un préstamo sea reducido sustancialmente, por ejemplo, que pase de 1 semana a 2 días o menos. De forma que no se quede atrás en comparación con su competencia.
   * No logrado, mientras que el tiempo entre solicitudes se disminuyó de manera considerable al faltar procesos no es posible autorizarlos.
 * Que no sea necesario completar todo el formulario de forma escrita, pudiendo subir imágenes y que la información de estas sea absorbida.
-  *No logrado, mientras que tecnologías necesarias comenzaron a ser desarrolladas, no se encuentran listas para implementación.
+  * No logrado, mientras que tecnologías necesarias comenzaron a ser desarrolladas, no se encuentran listas para implementación.
 
 ### Conclusión
 Como podemos notar los objetivos del proyecto no fueron cumplidos en su mayoría por lo que podemos catalogarlo como no logrado, aunque funcionalidades claves fueron desarrolladas, no fue suficiente respecto a los criterios definidos inicialmente.
