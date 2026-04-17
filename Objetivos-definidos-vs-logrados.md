@@ -29,11 +29,11 @@ A continuación se mostraran los pasos del flujo del proceso del préstamo de co
 Criterios más específicos y generales no solo del proceso como tal, sino del resultado, considerando además como medirlos:
 
 * Que no sea necesario ir presencialmente a tomar un préstamo, pudiendo tomarlo desde cualquier lado con acceso a internet.
-- No logrado, aunque se digitalizo parte del proceso todavía no cumple todos los requerimientos para poder brindar créditos de manera 100% digital.
+  * No logrado, aunque se digitalizo parte del proceso todavía no cumple todos los requerimientos para poder brindar créditos de manera 100% digital.
 * Que su SLA de aprobación de un préstamo sea reducido sustancialmente, por ejemplo, que pase de 1 semana a 2 días o menos. De forma que no se quede atrás en comparación con su competencia.
-- No logrado, mientras que el tiempo entre solicitudes se disminuyó de manera considerable al faltar procesos no es posible autorizarlos.
+  * No logrado, mientras que el tiempo entre solicitudes se disminuyó de manera considerable al faltar procesos no es posible autorizarlos.
 * Que no sea necesario completar todo el formulario de forma escrita, pudiendo subir imágenes y que la información de estas sea absorbida.
-- No logrado, mientras que tecnologías necesarias comenzaron a ser desarrolladas, no se encuentran listas para implementación.
+  *No logrado, mientras que tecnologías necesarias comenzaron a ser desarrolladas, no se encuentran listas para implementación.
 
 ### Conclusión
 Como podemos notar los objetivos del proyecto no fueron cumplidos en su mayoría por lo que podemos catalogarlo como no logrado, aunque funcionalidades claves fueron desarrolladas, no fue suficiente respecto a los criterios definidos inicialmente.
