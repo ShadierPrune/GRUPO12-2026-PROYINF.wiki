@@ -2,4 +2,4 @@ A continuación se listan los cambios realizados a partir de las observaciones d
 
 Para el HITO 1:
 
-- Se añadió la pagina Objetivos definidos vs logrados, en donde hacemos una evaluación en base a los objetivos iniciales del proyecto anterior y lo finalmente logrado al terminar el semestre.
+- Se añadió la pagina Objetivos definidos vs logrados, en donde hacemos una evaluación en base a los objetivos iniciales del proyecto anterior y lo finalmente logrado al terminar el semestre. --> [Objetivos definidos vs logrados](Objetivos-definidos-vs-logrados)
