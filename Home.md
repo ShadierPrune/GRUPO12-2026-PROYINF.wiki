@@ -9,7 +9,7 @@ Los elementos trabajados para el **HITO 1** son los siguientes:
 * [Alphas](Alphas)
 * [Revisión Historias de Usuarios y Cumplimiento de objetivos](Revisión-Historias-de-Usuarios-y-Cumplimiento-de-objetivos)
 * [Alphas Prioritarios](Alpha-Prioritarios)
-* [Objetivos definidos vs logrados](Objetivos-definidos-vs-logrados)(Proveniente de la recorreción de este hito)
+* [Objetivos definidos vs logrados](Objetivos-definidos-vs-logrados) (Proveniente de la recorreción de este hito)
 
 Los elementos trabajados para el **HITO 2** son los siguientes:
 * [Tablero](Tablero)
