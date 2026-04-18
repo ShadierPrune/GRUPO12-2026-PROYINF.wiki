@@ -15,6 +15,9 @@ Los elementos trabajados para el **HITO 2** son los siguientes:
 * [Tablero](Tablero)
 * [Modelo de dominio](Modelo-de-dominio-2)
 * [Escala de Story Points](Escala-de-Story-Points)
+* [Diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)
+
+Nota: El Diagrama de contexto no cambio para esta entrega, por lo tanto se redirecciona a la página anterior.
 
 La documentación de las correcciones hechas a partir de observaciones previas se pueden ver en la siguiente pestaña:
 
