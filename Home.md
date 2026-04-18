@@ -21,4 +21,4 @@ Nota: El Diagrama de contexto no cambio para esta entrega, por lo tanto se redir
 
 La documentación de las correcciones hechas a partir de observaciones previas se pueden ver en la siguiente pestaña:
 
-* [Recorrecciones](Recorrecciones-2)
+* [Recorrecciones 2](Recorrecciones-2)
