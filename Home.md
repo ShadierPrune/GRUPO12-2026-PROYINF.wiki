@@ -17,7 +17,7 @@ Los elementos trabajados para el **HITO 2** son los siguientes:
 * [Escala de Story Points](Escala-de-Story-Points)
 * [Diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)
 
-Nota: El Diagrama de contexto no cambio para esta entrega, por lo tanto se redirecciona a la página anterior.
+Nota: El diagrama de contexto no cambió para esta entrega; por lo tanto, se redirecciona a la página anterior. El diagrama de contexto muestra el alcance del proyecto; consideramos que los nuevos requisitos no modifican dicho alcance.
 
 La documentación de las correcciones hechas a partir de observaciones previas se pueden ver en la siguiente pestaña:
 
