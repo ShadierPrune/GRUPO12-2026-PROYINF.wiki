@@ -14,6 +14,7 @@ Los elementos trabajados para el **HITO 1** son los siguientes:
 Los elementos trabajados para el **HITO 2** son los siguientes:
 * [Tablero](Tablero)
 * [Modelo de dominio](Modelo-de-dominio-2)
+* [Escala de Story Points](Escala-de-Story-Points)
 
 La documentación de las correcciones hechas a partir de observaciones previas se pueden ver en la siguiente pestaña:
 
