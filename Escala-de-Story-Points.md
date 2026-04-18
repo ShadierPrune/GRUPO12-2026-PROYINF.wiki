@@ -1,0 +1,1 @@
+Para relizar la estimación, se utilizó una escala de 1 a 5 con los siguientes puntos de inflexión:
