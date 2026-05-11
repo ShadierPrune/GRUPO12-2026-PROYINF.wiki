@@ -1,10 +1,10 @@
+# Argumento del porqué no se cambió el Diagrama de contexto
+
+La razón por la que no se cambió fue debido que los cambios pedidos para este semestre serían más bien una extensión de lo que ya se pidió para la primera parte del proyecto (2025-2), por ejemplo, ahora en vez de hacer uso de OCR solo para el carnet, se pasó a usarlo para más tipos de documentos (lo cual no ha sido implementado aún), también la parte de recomendar o sugerir un préstamo personalizado no sé aleja mucho de alguno de los actores que ya se tenían considerados, por así decirlo, el que antes procesaba las simulaciones ahora también sugiere algunas, pero en sí seguiría siendo la institución, o en este caso el "sistema de ventas y operación de créditos de consumo" sigue siendo el mismo, solo qué internamente tiene más funcionalidades.
+
+Por lo tanto, no se hicieron cambios en el Diagrama de contexto pues se consideró que no aportaban información o una capacidad de mostrar el progreso en este punto, mientras que, por ejemplo, las historias de usuario sí pueden demostrar la intención de trabajar en nuevas funcionalidades a partir de la misma base o arquitectura de lo que se planeó inicialmente, sin tener que cambiar el contexto necesariamente.
+
 # Diagrama de contexto
-
-# Argumento de porque no se cambió el Diagrama de contexto
-
-La razón por la que no se cambió
-
-
 <img src="https://github.com/user-attachments/assets/3ed56696-3ff4-45f0-ad4f-87957f42b7cc" alt="Untitled" width="900"/>
 
 # Actores relevantes
