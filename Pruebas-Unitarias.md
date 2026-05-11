@@ -42,7 +42,7 @@ Las pruebas unitarias se realizan en torno a 4 HU, y su parte "unitaria" da a en
 
 - Endpoint usado: http://localhost:4500/process
 
-| Caso de prueba | Descripción | Resultado esperado | Resultado obtenido | Estado |
+| Descripción | Resultado esperado | Resultado obtenido | Estado |
 |----------|------|-------|--------|
 | Cliente que sube exitosamente la foto de su carnet de identidad | Respondiendo con éxito 200 (OK) | Se subió exitosamente respondiendo con un estado 200 | Exitoso |
 
@@ -50,6 +50,6 @@ Las pruebas unitarias se realizan en torno a 4 HU, y su parte "unitaria" da a en
 
 - Endpoint usado: http://localhost:4500/process
 
-| Caso de prueba | Descripción | Resultado esperado | Resultado obtenido | Estado |
+| Descripción | Resultado esperado | Resultado obtenido | Estado |
 |----------|------|-------|--------|
 | Simula a un cliente que, por accidente, apretó "Enviar" sin adjuntar la foto del carnet | El backend sea capaz de atajar el problema a tiempo, rechazando la solicitud ordenadamente con un código 400 (Bad Request) | Respondió exitósamente respondiendo con un código 400 (Bad Request) | Exitoso |
