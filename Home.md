@@ -19,6 +19,10 @@ Los elementos trabajados para el **HITO 2** son los siguientes:
 
 Nota: El diagrama de contexto no cambió para esta entrega; por lo tanto, se redirecciona a la página anterior. El diagrama de contexto muestra el alcance del proyecto; consideramos que los nuevos requisitos no modifican dicho alcance.
 
+Los elementos trabajados para el **HITO 3** son los siguientes:
+* [Realización HU10](Desarrollo-HU10)
+* [Pruebas Unitarias](Pruebas-Unitarias)
+
 La documentación de las correcciones hechas a partir de observaciones previas se pueden ver en la siguiente pestaña:
 
 * [Recorrecciones 2](Recorrecciones-2)
