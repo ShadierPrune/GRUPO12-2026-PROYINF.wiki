@@ -12,10 +12,10 @@ Las pruebas unitarias se realizan en torno a 4 HU, y su parte "unitaria" da a en
 
 - Endpoint usado: http://localhost:4000/api/v1/simulacion
 
-#### Prueba Unitaria 3
+#### Prueba Unitaria 3 --> HU04: Ingreso de datos a través de imágenes
 
-adadadad
+- Endpoint usado: 
 
-#### Prueba Unitaria 4
+#### Prueba Unitaria 4 --> HU02: Solicitud del préstamo
 
-adadadad
+- Endpoint usado: 
