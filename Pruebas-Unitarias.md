@@ -36,7 +36,7 @@ Las pruebas unitarias se realizan en torno a 4 HU, y su parte "unitaria" da a en
 
 | Descripción | Resultado esperado | Resultado obtenido | Estado |
 |-|-|-|-|
-| Guardar una simulación con `guardar: False` | Se generan los cálculos, peor no retorna la `id_simulacion` ni persiste en la DB | Se generó la id y persistió en la DB de igual forma | Fallido |
+| Guardar una simulación con `guardar: False` | Se generan los cálculos, pero no retorna la `id_simulacion` ni persiste en la DB | Se generó la id y persistió en la DB de igual forma | Fallido |
 
 #### Prueba Unitaria 3 --> HU04: Ingreso de datos a través de imágenes
 
@@ -44,7 +44,7 @@ Las pruebas unitarias se realizan en torno a 4 HU, y su parte "unitaria" da a en
 
 | Caso de prueba | Descripción | Resultado esperado | Resultado obtenido | Estado |
 |----------|----------|------|-------|--------|
-| Prueba unitaria 3 | cliente que sube exitosamente la foto de su carnet de identidad | respondiendo con éxito 200 (OK) | Se subio exitosamente respondiendo con un estado 200  | Exitoso |
+| Prueba unitaria 3 | Cliente que sube exitosamente la foto de su carnet de identidad | Respondiendo con éxito 200 (OK) | Se subió exitosamente respondiendo con un estado 200 | Exitoso |
 
 #### Prueba Unitaria 4 --> HU02: Solicitud del préstamo
 
@@ -52,4 +52,4 @@ Las pruebas unitarias se realizan en torno a 4 HU, y su parte "unitaria" da a en
 
 | Caso de prueba | Descripción | Resultado esperado | Resultado obtenido | Estado |
 |----------|----------|------|-------|--------|
-| Prueba unitaria 4 | Simula a un cliente que, por accidente, apretó "Enviar" sin adjuntar la foto del carnet | el backend sea capaz de atajar el problema a tiempo, rechazando la solicitud ordenadamente con un código 400 (Bad Request) | respondio exitosamente respondiendo con un  código 400 (Bad Request)  | Exitoso |
+| Prueba unitaria 4 | Simula a un cliente que, por accidente, apretó "Enviar" sin adjuntar la foto del carnet | El backend sea capaz de atajar el problema a tiempo, rechazando la solicitud ordenadamente con un código 400 (Bad Request) | Respondió exitósamente respondiendo con un código 400 (Bad Request) | Exitoso |
