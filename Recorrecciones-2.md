@@ -6,4 +6,4 @@ Para el HITO 1:
 
 Para el HITO 2:
 
-- Faltó argumentar mejor la elección de no cambiar el Modelo de Dominio. --> [Modelo de Dominio](Modelo-de-Dominio-2)
+- Faltó argumentar mejor la elección de no cambiar el Diagrama de Contexto. --> [Actores relevantes y Diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)
