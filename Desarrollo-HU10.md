@@ -1,0 +1,1 @@
+Esta historia de usuario está desarrollada con lo pedido en issues.
