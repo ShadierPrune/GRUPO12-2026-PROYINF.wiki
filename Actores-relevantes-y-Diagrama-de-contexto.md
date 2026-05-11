@@ -1,4 +1,10 @@
 # Diagrama de contexto
+
+# Argumento de porque no se cambió el Diagrama de contexto
+
+La razón por la que no se cambió
+
+
 <img src="https://github.com/user-attachments/assets/3ed56696-3ff4-45f0-ad4f-87957f42b7cc" alt="Untitled" width="900"/>
 
 # Actores relevantes
