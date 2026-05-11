@@ -22,6 +22,7 @@ Nota: El diagrama de contexto no cambió para esta entrega; por lo tanto, se red
 Los elementos trabajados para el **HITO 3** son los siguientes:
 * [Realización HU10](Desarrollo-HU10)
 * [Pruebas Unitarias](Pruebas-Unitarias)
+* [Tablero](Tablero)(Se actualizó)
 
 La documentación de las correcciones hechas a partir de observaciones previas se pueden ver en la siguiente pestaña:
 
