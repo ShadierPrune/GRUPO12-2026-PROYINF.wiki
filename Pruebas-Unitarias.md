@@ -4,6 +4,24 @@ Las pruebas unitarias se realizan en torno a 4 HU, y su parte "unitaria" da a en
 
 - Endpoint usado: http://localhost:4000/api/v1/simulacion
 
+<table>
+  <tr>
+    <th align="center">Descripción</th>
+    <th align="center">Resultado Esperado</th>
+    <th align="center">Resultado Obtenido</th>
+    <th align="center">Estado</th>
+  </tr>
+
+  <tr>
+    <td align="center">Este caso de prueba intenta probar el caso en que se ingrese 0 al monto del crédito, donde debería tirar obviamente que o no se puede (lógica del negocio), o que la respuesta sea 0 (lógica del cálculo)</td>
+    <td align="center">Se espera que el monto total a pagar sea 0, siendo 0 el monto mensual también y que los intereses por pagar sea 0</td>
+    <td align="center">Todas las variables que debían ser 0 daban 0 correctamente</td>
+    <td align="center">Exitoso</td>
+  </tr>
+
+  
+</table>
+
 #### Prueba Unitaria 2 --> HU06: Guardar simulación
 
 - Endpoint usado: http://localhost:4000/api/v1/simulacion
