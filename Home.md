@@ -24,6 +24,10 @@ Los elementos trabajados para el **HITO 3** son los siguientes:
 * [Pruebas Unitarias](Pruebas-Unitarias)
 * [Tablero](Tablero)(Se actualizó)
 
+Los elementos trabajados para el **HITO 4** son los siguientes:
+* [Concerns y trade-offs](Concerns-y-trade-offs)
+* [Iteración HU](Iteracion-HU)
+
 La documentación de las correcciones hechas a partir de observaciones previas se pueden ver en la siguiente pestaña:
 
 * [Recorrecciones 2](Recorrecciones-2)
