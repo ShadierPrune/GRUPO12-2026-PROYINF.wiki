@@ -25,7 +25,7 @@ Los elementos trabajados para el **HITO 3** son los siguientes:
 * [Tablero](Tablero)(Se actualizó)
 
 Los elementos trabajados para el **HITO 4** son los siguientes:
-* Arquitectura del proyecto(Arquitectura-del-proyecto)
+* [Arquitectura del proyecto](Arquitectura-del-proyecto)
 * [Concerns y trade-offs](Concerns-y-trade-offs)
 * [Iteración HU](Iteracion-HU)
 
