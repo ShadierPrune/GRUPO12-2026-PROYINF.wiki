@@ -7,3 +7,8 @@ Para el HITO 1:
 Para el HITO 2:
 
 - Faltó argumentar mejor la elección de no cambiar el Diagrama de Contexto. --> [Actores relevantes y Diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)
+
+Para el HITO 3:
+
+- Se añadió el tearDownClass() a las pruebas unitarias que faltaban.
+- Se corrigieron las tablas para las pruebas unitarias, tanto de las "issues" como de la página de la wiki: dabhfjekasbfkjiba
