@@ -12,7 +12,7 @@ Se quiere implementar una modalidad predictiva al sistema de simulación, de tal
 
 ## Decisiones de arquitectura requeridas:
 
-Una arquitectura de tipo Event-Driven podría funcionar en este contexto ya que, por ejemplo, si un cliente ingresa sus datos de antecedentes históricos entonces se enviaría o activaría un evento al que el modelo predictivo esté suscrito, y este calcule una oferta personalizada para el cliente, sin afectar al modelo determinista. También puede usarse cuando el cliente modifique los parámetros de la simulación (monto, tasa) y la guarde, activando o enviando otro evento en el que el modelo determinista calcule el valor de las cuotas y el modelo predictivo evalúe la probabilidad de aprobación.
+Una arquitectura de tipo Event-Driven podría funcionar en este contexto ya que, por ejemplo, si un cliente ingresa sus datos de antecedentes históricos entonces se enviaría o activaría un evento al que el modelo predictivo esté suscrito, y este calcule una oferta personalizada para el cliente, sin afectar al modelo determinista. También puede usarse cuando el cliente modifique los parámetros de la simulación (monto, cantidad de cuotas) y la guarde, activando o enviando otro evento en el que el modelo determinista calcule el valor de las cuotas y el modelo predictivo evalúe la probabilidad de aprobación.
 
 Una arquitectura basada en servicios también funcionaría, pues se tendría que definir un "servicio de simulaciones" y dentro de este tener 2 componentes (el modelo predictivo y el determinista) que comportan la base de datos del banco.
 
