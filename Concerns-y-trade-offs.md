@@ -14,7 +14,7 @@ Se quiere implementar una modalidad predictiva al sistema de simulación, de tal
 
 Una arquitectura de tipo Event-Driven podría funcionar en este contexto ya que, por ejemplo, si un cliente ingresa sus datos de antecedentes históricos entonces se enviaría o activaría un evento al que el modelo predictivo esté suscrito, y este calcule una oferta personalizada para el cliente, sin afectar al modelo determinista. También puede usarse cuando el cliente modifique los parámetros de la simulación (monto, cantidad de cuotas) y la guarde, activando o enviando otro evento en el que el modelo determinista calcule el valor de las cuotas y el modelo predictivo evalúe la probabilidad de aprobación.
 
-Una arquitectura basada en servicios también funcionaría, pues se tendría que definir un "servicio de simulaciones" y dentro de este tener 2 componentes (el modelo predictivo y el determinista) que comportan la base de datos del banco.
+Una arquitectura basada en servicios también funcionaría, pues se tendría que definir un "servicio de simulaciones" y dentro de este tener 2 componentes (el modelo predictivo y el determinista) que compartan la base de datos del banco.
 
 Actualmente nuestro diseño a nivel general implementa una arquitectura de microservicios, donde cada servicio (simulación, OCR, autenticación, base de datos) cumple su función específica. Sin embargo, la parte de simulación sigue una arquitectura casi monolítica en donde todo el código está en un único archivo. Esto hace que añadir la nueva modalidad pedida en el concern sea difícil de implementar y afectaría a la mantenibilidad y la adecuación funcional.
 
