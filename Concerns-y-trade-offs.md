@@ -18,7 +18,7 @@ Una arquitectura basada en servicios también funcionaría, pues se tendría que
 
 Actualmente nuestro diseño a nivel general implementa una arquitectura de microservicios, donde cada servicio (simulación, OCR, autenticación, base de datos) cumple su función específica. Sin embargo, la parte de simulación sigue una arquitectura casi monolítica en donde todo el código está en un único archivo. Esto hace que añadir la nueva modalidad pedida en el concern sea difícil de implementar y afectaría a la mantenibilidad y la adecuación funcional.
 
-## Trade-offs
+## Trade-offs:
 
 Una solución a este problema es cambiar la arquitectura interna de API Simulación desde una casi monolítica a una basada en capas, separando las responsabilidades y permitiendo la mantenibilidad a largo plazo. En otras palabras, si separamos las capas (tal que Routes → Controllers → Services → Database) se pueden programar ambos modelos en archivos distintos, y si el cliente quisiera cambiar una regla de riesgo en algún momento no se correría el riesgo de pasar a llevar al modelo determinista.
 
