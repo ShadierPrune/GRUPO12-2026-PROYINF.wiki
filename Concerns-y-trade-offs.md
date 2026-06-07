@@ -24,7 +24,25 @@ Una solución a este problema es cambiar la arquitectura interna de API Simulaci
 
 El lado negativo es que habrá una mayor cantidad de código intermedio, o sea que si se quisiera hacer una consulta rápida a la base de datos ahora el dato tendría que viajar a través de múltiples capas, afectando en el rendimiento de la simulación.
 
-# 2.
+# 2. Escaneo de documentos mediante OCR y relleno de datos faltantes. 
+
+El sistema debe extraer información desde documentos digitales validando integridad y consistencia, permitiendo completar manualmente los datos faltantes cuando la captura sea incompleta.
+
+## Atributos de calidad afectados por el concern (según ISO 25010):
+
+- Reliability (Fault-tolerance): El sistema debe ser capaz de manejar escenarios donde el documento sea ilegible o la extracción falle parcialmente, sin que esto provoque la caída o bloqueo del servicio.
+
+- Functional suitability (Func correctness): Es fundamental validar la consistencia de los datos extraídos para asegurar que la información capturada por el OCR sea correcta y precisa antes de almacenarla.
+
+- Usability (Operability): Se debe proveer un mecanismo fluido para que el usuario tome el control y complete manualmente la información que el motor de extracción no pudo reconocer.
+
+## Decisiones de arquitectura requeridas:
+Actualmente se usa una arquitectura de microservicios, donde cada servicio es independiente, lo que nos permite modificar el funcionamiento de esta sin afectar en mayoria a los demas servicios. Pero una arquitectura Pipes and Filters podría funcionar de forma óptima en este contexto, ya que si un cliente sube un documento digital, la imagen pasaría por filtros independientes (estandarización, OCR y validación). Si el último filtro detecta una captura incompleta, en lugar de lanzar un error, devolvería un objeto con los datos faltantes para que el usuario los complete manualmente sin afectar el flujo de la aplicación.
+
+
+## Trade-offs:
+
+Para satisfacer el requisito de completar manualmente los datos, se descarta una validación simple de “éxito/fracaso”. Se debería modificar el JSON que devuelve cada vez que se llame a un endpoint del OCR. Como se dijo antes, en lugar de tener solo éxito o fracaso, se podría incorporar un estado intermedio, el cual sería “incompleto”, donde se devolverían los datos que efectivamente se escanearon y, en vacío, los campos faltantes por rellenar. El problema de esto es que requiere invertir más tiempo de ingeniería, diseñando controladores que manejen estados parciales y una interfaz de usuario dinámica, lo que aumenta el costo y el tiempo de desarrollo, aunque se prioriza la usabilidad final.
 
 # 3.
 
