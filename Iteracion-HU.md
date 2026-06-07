@@ -1,0 +1,24 @@
+# Iteración HU 9:
+
+## Rationale:
+
+En base al análisis de la arquitectura de software actual y al Concern 1, se llegó a la conclusión de que para permitir la implementación de un modelo predictivo que generase una simulación personalizada para un cliente específico a partir de sus datos (historial de deudas, estabilidad laboral, sueldo actual, entre otros), era necesario refactorizar el microservicio de simulación desde una arquitectura monolítica a una basada en capas. Esto permite cumplir con distintos estándares de calidad ISO 25010 definidos en el Concern, como lo son mejorar la mantenibilidad del código, en caso de realizar modificaciones futuras a alguno de los modelos (antes era un código espagueti); facilitar el testeo, haciendo que la capa de servicios (`simulacion-service.ts`) pueda ser instanciada y probada de forma aislada; y lo más importante, permitir la coexistencia entre el modelo determinista, que se encarga de calcular el valor de las cuotas, y el predictivo, que calcula la oferta personalizada según los datos del cliente.
+
+## Registro de cambios:
+
+* Parte afectada: `simulacion/src` (microservicio de simulación)
+* Estado anterior:
+  - El código originalmente estaba organizado como un monolito de un solo archivo, por lo que la definición de rutas, la lógica del cálculo de costo de cuotas, y la persistencia de datos estaba en un único archivo.
+<p align="center">
+  <img width="268" height="198" alt="ingesoft" src="https://github.com/user-attachments/assets/d9f71f34-5eab-4e46-a9c3-03f09d6957e6" />
+</p>
+
+* Estado actual:
+  - Se dividió el archivo `server.ts` y se reestructuró el microservicio implementando una arquitectura de capas.
+  - Se crearon las siguientes carpetas en el código:
+    - `src/routes/`: Contiene `simulacion.routes.ts`. Define exclusivamente los endpoints de la API.
+    - `src/controllers/`: Contiene `simulacion.controller.ts`. Responsable de interceptar la petición HTTP, validar los tipos de datos de entrada y retornar los códigos de estado HTTP (200, 400, 500).
+    - `src/services/`: Contiene `simulacion.service.ts`. Contiene la lógica de cálculo de cuotas financieras.
+    - `src/repositories/`: Contiene `simulacion.repository.ts`. Centraliza todas las consultas SQL.
+
+  - El archivo `server.ts` se redujo exclusivamente a la configuración e inicialización de Express.
