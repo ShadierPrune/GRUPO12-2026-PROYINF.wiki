@@ -22,6 +22,26 @@ Las pruebas unitarias se realizan en torno a 4 HU, y su parte "unitaria" da a en
   
 </table>
 
+AHORA SI QUE SI
+
+inputs, salida esperada, contexto de ejecución
+<table>
+  <tr>
+    <th align="center">Inputs</th>
+    <th align="center">Salida esperada</th>
+    <th align="center">Contexto de ejecución</th>
+  </tr>
+
+  <tr>
+    <td align="center">"monto": 0, "plazo": 6, "taza": 1.5</td>
+    <td align="center">Debería dar 0, pues solo era para revisar que no diera montos negativos. Se espera que el monto total a pagar sea 0, siendo 0 el monto mensual también y que los intereses por pagar sea 0, es decir: cuota_esperada == 0, intereses_esperado == 0 y total_pagado == 0</td>
+    <td align="center">Este caso de prueba intenta probar el caso en que se ingrese 0 al monto del crédito, donde debería tirar obviamente que o no se puede (lógica del negocio), o que la respuesta sea 0 (lógica del cálculo). Todas las variables que debían ser 0 daban 0 correctamente</td>
+
+  </tr>
+
+  
+</table>
+
 #### Prueba Unitaria 2 --> HU06: Guardar simulación
 
 - Endpoint usado: http://localhost:4000/api/v1/simulacion
