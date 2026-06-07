@@ -8,10 +8,21 @@ Se quiere implementar una modalidad predictiva al sistema de simulación, de tal
 - Usabilidad: Respecto a operabilidad (“Operability”), el sistema debería dejar al usuario cambiar de modelo fácilmente, asegurando que las simulaciones anteriores ni los datos de la simulación en proceso se pierdan.
 - Adecuación Funcional: Respecto a pertinencia funcional (“Functional appropriateness”), el sistema debe permitir que se pueda utilizar tanto el modelo predictivo (idealmente una recomendación de préstamo inicial) como el modelo determinista (para quienes prefieren asignar manualmente los parámetros del préstamo.
 - Eficiencia de rendimiento: Respecto a comportamiento temporal (“Time behavior”), cuando un cliente quiera cambiar de un modelo de simulación a otro, el cambio debería hacerse en el menor tiempo posible.
+- Compatibilidad: Respecto a coexistencia ("Co-existency"), ambas modalidades deben funcionar dentro de la misma infraestructura sin abusar de los recursos. Si el modelo predictivo consume muchos recursos, de todas formas no se debería ralentizar al determinista con el cálculo de las cuotas.
 
 ## Decisiones de arquitectura requeridas:
 
-blabla
+Una arquitectura de tipo Event-Driven podría funcionar en este contexto ya que, por ejemplo, si un cliente ingresa sus datos de antecedentes históricos entonces se enviaría o activaría un evento al que el modelo predictivo esté suscrito, y este calcule una oferta personalizada para el cliente, sin afectar al modelo determinista. También puede usarse cuando el cliente modifique los parámetros de la simulación (monto, tasa) y la guarde, activando o enviando otro evento en el que el modelo determinista calcule el valor de las cuotas y el modelo predictivo evalúe la probabilidad de aprobación.
+
+Una arquitectura basada en servicios también funcionaría, pues se tendría que definir un "servicio de simulaciones" y dentro de este tener 2 componentes (el modelo predictivo y el determinista) que comportan la base de datos del banco.
+
+Actualmente nuestro diseño a nivel general implementa una arquitectura de microservicios, donde cada servicio (simulación, OCR, autenticación, base de datos) cumple su función específica. Sin embargo, la parte de simulación sigue una arquitectura casi monolítica en donde todo el código está en un único archivo. Esto hace que añadir la nueva modalidad pedida en el concern sea difícil de implementar y afectaría a la mantenibilidad y la adecuación funcional.
+
+## Trade-offs
+
+Una solución a este problema es cambiar la arquitectura interna de API Simulación desde una casi monolítica a una basada en capas, separando las responsabilidades y permitiendo la mantenibilidad a largo plazo. En otras palabras, si separamos las capas (tal que Routes → Controllers → Services → Database) se pueden programar ambos modelos en archivos distintos, y si el cliente quisiera cambiar una regla de riesgo en algún momento no se correría el riesgo de pasar a llevar al modelo determinista.
+
+El lado negativo es que habrá una mayor cantidad de código intermedio, o sea que si se quisiera hacer una consulta rápida a la base de datos ahora el dato tendría que viajar a través de múltiples capas, afectando en el rendimiento de la simulación.
 
 # 2.
 
