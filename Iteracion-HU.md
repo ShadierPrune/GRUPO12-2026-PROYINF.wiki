@@ -22,3 +22,6 @@ En base al análisis de la arquitectura de software actual y al Concern 1, se ll
     - `src/repositories/`: Contiene `simulacion.repository.ts`. Centraliza todas las consultas SQL.
 
   - El archivo `server.ts` se redujo exclusivamente a la configuración e inicialización de Express.
+<p align="center">
+  <img width="286" height="373" alt="image" src="https://github.com/user-attachments/assets/2ae7e22a-25cd-4acb-939c-8c1c26c25d7b" />
+</p>
