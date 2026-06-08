@@ -33,12 +33,6 @@ Las pruebas unitarias se realizan en torno a 4 HU, y su parte "unitaria" da a en
 
 - Endpoint usado: http://localhost:4000/api/v1/simulacion
 
-| Descripción | Resultado esperado | Resultado obtenido | Estado |
-|-|-|-|-|
-| Guardar una simulación con `guardar: False` | Se generan los cálculos, pero no retorna la `id_simulacion` ni persiste en la DB | Se generó la id y persistió en la DB de igual forma | Fallido |
-
-inputs, salida esperada, contexto de ejecución
-
 | Inputs | Salida esperada | Contexto de ejecución |
 |-|-|-|
 | "monto": 500000, "plazo": 24, "taza": 1.2, "guardar": False | Se generan los cálculos, pero no retorna la `id_simulacion` ni persiste en la DB | Guardar una simulación con `guardar: False` y que efectivamente no se guarde. En este caso se generó la id y persistió en la DB de igual forma, por lo tanto fue fallido |
@@ -50,6 +44,10 @@ inputs, salida esperada, contexto de ejecución
 | Descripción | Resultado esperado | Resultado obtenido | Estado |
 |----------|------|-------|--------|
 | Cliente que sube exitosamente la foto de su carnet de identidad | Respondiendo con éxito 200 (OK) | Se subió exitosamente respondiendo con un estado 200 | Exitoso |
+
+| Inputs | Salida esperada | Contexto de ejecución |
+|-|-|-|
+| Cliente que sube exitosamente la foto de su carnet de identidad | Respondiendo con éxito 200 (OK) | Se espera que al subir la imagen responda con un estado 200| 
 
 #### Prueba Unitaria 4 --> HU02: Solicitud del préstamo
 
