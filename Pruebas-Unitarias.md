@@ -25,10 +25,9 @@ Las pruebas unitarias se realizan en torno a 4 HU, y su parte "unitaria" da a en
 
 - Endpoint usado: http://localhost:4000/api/v1/simulacion
 
-| Inputs| Salida esperada | Contexto de ejecución |
+| Inputs | Salida esperada | Contexto de ejecución |
 |-|-|-|
 |"monto": 500000, "plazo": 24, "taza": 1.2, "guardar": True | Que se genere la id y persista en la DB | Guardar una simulación con `guardar: True`, y que se generan los cálculos y retorno de `id_simulacion` |
-
 
 #### Prueba Unitaria 2.5 --> HU06: Guardar simulación (Se revisa el caso contrario a la prueba 2, se añade por redundancia, ambas son útiles para ver lo mismo)
 
@@ -37,6 +36,11 @@ Las pruebas unitarias se realizan en torno a 4 HU, y su parte "unitaria" da a en
 | Descripción | Resultado esperado | Resultado obtenido | Estado |
 |-|-|-|-|
 | Guardar una simulación con `guardar: False` | Se generan los cálculos, pero no retorna la `id_simulacion` ni persiste en la DB | Se generó la id y persistió en la DB de igual forma | Fallido |
+
+inputs, salida esperada, contexto de ejecución
+
+| Inputs | Salida esperada | Contexto de ejecución |
+| "monto": 500000, "plazo": 24, "taza": 1.2, "guardar": False | Se generan los cálculos, pero no retorna la `id_simulacion` ni persiste en la DB | Guardar una simulación con `guardar: False` y que efectivamente no se guarde. En este caso se generó la id y persistió en la DB de igual forma, por lo tanto fue fallido|
 
 #### Prueba Unitaria 3 --> HU04: Ingreso de datos a través de imágenes
 
