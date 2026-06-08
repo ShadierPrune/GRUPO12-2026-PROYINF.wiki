@@ -41,10 +41,6 @@ Las pruebas unitarias se realizan en torno a 4 HU, y su parte "unitaria" da a en
 
 - Endpoint usado: http://localhost:4500/process
 
-| Descripción | Resultado esperado | Resultado obtenido | Estado |
-|----------|------|-------|--------|
-| Cliente que sube exitosamente la foto de su carnet de identidad | Respondiendo con éxito 200 (OK) | Se subió exitosamente respondiendo con un estado 200 | Exitoso |
-
 | Inputs | Salida esperada | Contexto de ejecución |
 |-|-|-|
 | Cliente que sube exitosamente la foto de su carnet de identidad | Respondiendo con éxito 200 (OK) | Se espera que al subir la imagen responda con un estado 200| 
