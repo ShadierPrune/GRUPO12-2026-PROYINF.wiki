@@ -68,6 +68,7 @@ La arquitectura actual basada en microservicios permite abordar adecuadamente es
 - Implementación de trazabilidad para operaciones críticas.
 - Restricción de acceso a documentos procesados por OCR y documentos firmados digitalmente.
 - Protección de las integraciones con servicios externos como biometría, firma digital y proveedores de información financiera.
+
 Estas medidas permiten satisfacer los requisitos de seguridad manteniendo la arquitectura actual basada en microservicios.
 
 ## Trade-offs:
