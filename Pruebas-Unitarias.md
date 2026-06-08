@@ -31,6 +31,11 @@ Las pruebas unitarias se realizan en torno a 4 HU, y su parte "unitaria" da a en
 
 inputs, salida esperada, contexto de ejecución
 
+| Inputs| Salida esperada | Contexto de ejecución |
+|-|-|-|
+|"monto": 500000, "plazo": 24, "taza": 1.2, "guardar": True | Que se genere la id y persista en la DB | Guardar una simulación con `guardar: True`, y que se generan los cálculos y retorno de `id_simulacion` |
+
+
 #### Prueba Unitaria 2.5 --> HU06: Guardar simulación (Se revisa el caso contrario a la prueba 2, se añade por redundancia, ambas son útiles para ver lo mismo)
 
 - Endpoint usado: http://localhost:4000/api/v1/simulacion
