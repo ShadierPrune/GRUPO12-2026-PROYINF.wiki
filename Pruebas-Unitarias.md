@@ -40,7 +40,7 @@ Las pruebas unitarias se realizan en torno a 4 HU, y su parte "unitaria" da a en
 inputs, salida esperada, contexto de ejecución
 
 | Inputs | Salida esperada | Contexto de ejecución |
-| "monto": 500000, "plazo": 24, "taza": 1.2, "guardar": False | Se generan los cálculos, pero no retorna la `id_simulacion` ni persiste en la DB | Guardar una simulación con `guardar: False` y que efectivamente no se guarde. En este caso se generó la id y persistió en la DB de igual forma, por lo tanto fue fallido|
+| "monto": 500000, "plazo": 24, "taza": 1.2, "guardar": False | Se generan los cálculos, pero no retorna la `id_simulacion` ni persiste en la DB | Guardar una simulación con `guardar: False` y que efectivamente no se guarde. En este caso se generó la id y persistió en la DB de igual forma, por lo tanto fue fallido |
 
 #### Prueba Unitaria 3 --> HU04: Ingreso de datos a través de imágenes
 
