@@ -39,10 +39,15 @@ Durante la evaluación arquitectónica se identificó como concern relevante la 
 
 # Iteración HU02:
 
-En el HITO 3, se realizó la prueba unitaria número 4, la cuál revisaba cuando se envía la solicitud sin enviar la fotografía del carnet, el resultado fue que detectaba el error y no enviaba la solicitud.
+## Rationale:
 
-Ahora bien ya que se....
+En el HITO 3, se realizó la prueba unitaria número 4, la cuál revisaba cuando se envía la solicitud sin enviar la fotografía del carnet, el resultado fue que detectaba el error y no enviaba la solicitud (lo cual es lo esperado). La importancia de está HU radica en que se pueda solicitar un préstamo correctamente, y fue una de las pruebas unitarias que se decidió realizar puesto que, era vital que en caso de error no empiece a usar información vacía, pues podría tirar algún error más adelante del proceso. 
 
+## Registro de cambios:
+
+Ahora bien, ya que funcionaba correctamente simplemente se decidió añadir un nuevo criterio de aceptación para: 
+
+**Dado**: el cliente al enviar el formulario **Cuando** lo envía sin adjuntar su carnet **Entonces**: el sistema no le deja enviarlo (tira error). 
 
 # Iteración HU06:
 
