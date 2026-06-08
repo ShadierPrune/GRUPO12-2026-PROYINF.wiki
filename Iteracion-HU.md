@@ -25,3 +25,13 @@ En base al análisis de la arquitectura de software actual y al Concern 1, se ll
 <p align="center">
   <img width="286" height="373" alt="image" src="https://github.com/user-attachments/assets/2ae7e22a-25cd-4acb-939c-8c1c26c25d7b" />
 </p>
+
+# Iteración HU 11:
+
+## Rationale:
+
+Durante la evaluación arquitectónica se identificó como concern relevante la seguridad y protección de datos financieros y personales. Dado que esta funcionalidad procesa documentación sensible como cédulas de identidad, liquidaciones de sueldo y otros antecedentes financieros, se consideró necesario complementar la historia con requisitos explícitos de protección y control de acceso. Este cambio no modifica el comportamiento funcional principal de la historia, sino que fortalece sus criterios de aceptación para alinearlos con los atributos de calidad identificados durante el análisis arquitectónico.
+
+## Registro de cambios:
+- Se incorpora un nuevo criterio de aceptación relacionado con la protección de la información procesada durante la validación documental.
+- CA: Los documentos cargados por el cliente sólo podrán ser procesados y consultados por usuarios autenticados y autorizados.
