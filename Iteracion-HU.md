@@ -44,7 +44,20 @@ En el HITO 3, se realizó la prueba unitaria número 4, la cuál revisaba cuando
 Ahora bien ya que se....
 
 
+# Iteración HU06:
 
+## Rationale:
+
+En el HITO 3 se realizó la prueba unitaria N.° 2.5, la cual consistía en verificar que una simulación configurada con el parámetro `guardar: false` no fuera almacenada. Sin embargo, el resultado fue fallido, ya que el sistema generó un ID y persistió la simulación en la base de datos de todas formas.
+
+
+## Registro de cambios:
+
+Para solucionar este problema, se realizaron modificaciones en el código de **api-simulación**, específicamente en el servidor y en el controlador, con el fin de que utilizaran correctamente el parámetro `guardar`. Además, se actualizó el archivo de inicialización de la base de datos para que la tabla de simulaciones se creara correctamente.
+
+<p align="center">
+<img width="750" height="290" alt="image" src="https://github.com/user-attachments/assets/52c9c0cd-56ec-4d72-bc5e-167c75d7dabc" />
+</p>
 
 
 
