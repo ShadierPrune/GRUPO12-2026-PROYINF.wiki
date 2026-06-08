@@ -35,3 +35,16 @@ Durante la evaluación arquitectónica se identificó como concern relevante la 
 ## Registro de cambios:
 - Se incorpora un nuevo criterio de aceptación relacionado con la protección de la información procesada durante la validación documental.
 - CA: Los documentos cargados por el cliente sólo podrán ser procesados y consultados por usuarios autenticados y autorizados.
+
+
+# Iteración HU02:
+
+En el HITO 3, se realizó la prueba unitaria número 4, la cuál revisaba cuando se envía la solicitud sin enviar la fotografía del carnet, el resultado fue que detectaba el error y no enviaba la solicitud.
+
+Ahora bien ya que se....
+
+
+
+
+
+
