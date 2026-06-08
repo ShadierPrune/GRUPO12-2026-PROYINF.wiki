@@ -44,5 +44,36 @@ Actualmente se usa una arquitectura de microservicios, donde cada servicio es in
 
 Para satisfacer el requisito de completar manualmente los datos, se descarta una validación simple de “éxito/fracaso”. Se debería modificar el JSON que devuelve cada vez que se llame a un endpoint del OCR. Como se dijo antes, en lugar de tener solo éxito o fracaso, se podría incorporar un estado intermedio, el cual sería “incompleto”, donde se devolverían los datos que efectivamente se escanearon y, en vacío, los campos faltantes por rellenar además de cambiar la arquitectura del ocr de ser simplemente la api la cual se llama y responde a la Pipes and Filters la cual seguiría una cierta guía para cada documento que le tocara escanear. El problema de esto es que requiere invertir más tiempo de ingeniería, diseñando controladores que manejen estados parciales y una interfaz de usuario dinámica en el formulario, lo que aumenta el costo y el tiempo de desarrollo, aunque se prioriza la usabilidad final.
 
-# 3.
+# 3. Seguridad y protección de datos financieros y personales.
+
+
+Se maneja información altamente sensible de sus clientes, incluyendo antecedentes personales, documentos de identidad, liquidaciones de sueldo y datos financieros utilizados durante el proceso de simulación, solicitud y evaluación de préstamos. Es necesario garantizar la confidencialidad, integridad y acceso controlado a esta información.
+
+## Atributos de calidad afectados por el concern (según ISO 25010):
+
+- Security: La arquitectura debe asegurar que la información financiera y personal sea accesible únicamente por usuarios y servicios autorizados, además de protegerla frente a modificaciones no autorizadas y garantizar la autenticidad de las operaciones realizadas.
+
+- Reliability: La pérdida, corrupción o modificación indebida de datos podría afectar directamente el proceso de evaluación crediticia. Por ello, la solución debe garantizar la consistencia e integridad de la información durante todo el flujo del préstamo.
+
+- Performance efficiency: La incorporación de mecanismos de seguridad como autenticación, autorización y cifrado agrega procesamiento adicional a las operaciones del sistema. La arquitectura debe equilibrar estos controles con tiempos de respuesta adecuados para no afectar la experiencia del usuario.
+
+- Usability: Las medidas de seguridad deben proteger la información sin generar una complejidad excesiva para los clientes. Procesos de autenticación o validación demasiado invasivos podrían dificultar la solicitud digital de préstamos y aumentar la tasa de abandono.
+
+
+## Decisiones de arquitectura requeridas:
+La arquitectura actual basada en microservicios permite abordar adecuadamente este concern mediante la separación de responsabilidades y el aislamiento de funcionalidades críticas. La existencia de servicios independientes como Auth API, OCR API, API Simulación y Signer permite aplicar controles específicos según la sensibilidad de la información que procesa cada componente. Además, el uso de un API Gateway proporciona un punto centralizado para controlar el acceso a los distintos servicios. Considerando los requisitos derivados de este concern se requiere fortalecer ciertos mecanismos de seguridad mediante:
+- Centralización de la autenticación y autorización a través de Auth API.
+- Validación de tokens y permisos desde el API Gateway.
+- Cifrado de las comunicaciones entre clientes y servicios.
+- Implementación de trazabilidad para operaciones críticas.
+- Restricción de acceso a documentos procesados por OCR y documentos firmados digitalmente.
+- Protección de las integraciones con servicios externos como biometría, firma digital y proveedores de información financiera.
+Estas medidas permiten satisfacer los requisitos de seguridad manteniendo la arquitectura actual basada en microservicios.
+
+## Trade-offs:
+
+La incorporación de controles adicionales de autenticación, autorización, auditoría y cifrado incrementa el procesamiento requerido por cada solicitud. Esto mejora la protección de los datos, pero puede aumentar los tiempos de respuesta de algunas operaciones.
+La separación en múltiples microservicios permite aislar responsabilidades y aplicar controles específicos, pero también incrementa la cantidad de comunicaciones entre componentes que deben ser protegidas y monitoreadas.
+Mecanismos adicionales de validación de identidad y control de acceso fortalecen la seguridad del sistema, aunque pueden introducir pasos adicionales para el usuario y afectar la fluidez del proceso de solicitud.
+
 
