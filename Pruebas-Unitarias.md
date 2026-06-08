@@ -6,27 +6,6 @@ Las pruebas unitarias se realizan en torno a 4 HU, y su parte "unitaria" da a en
 
 <table>
   <tr>
-    <th align="center">Descripción</th>
-    <th align="center">Resultado Esperado</th>
-    <th align="center">Resultado Obtenido</th>
-    <th align="center">Estado</th>
-  </tr>
-
-  <tr>
-    <td align="center">Este caso de prueba intenta probar el caso en que se ingrese 0 al monto del crédito, donde debería tirar obviamente que o no se puede (lógica del negocio), o que la respuesta sea 0 (lógica del cálculo)</td>
-    <td align="center">Se espera que el monto total a pagar sea 0, siendo 0 el monto mensual también y que los intereses por pagar sea 0</td>
-    <td align="center">Todas las variables que debían ser 0 daban 0 correctamente</td>
-    <td align="center">Exitoso</td>
-  </tr>
-
-  
-</table>
-
-AHORA SI QUE SI
-
-inputs, salida esperada, contexto de ejecución
-<table>
-  <tr>
     <th align="center">Inputs</th>
     <th align="center">Salida esperada</th>
     <th align="center">Contexto de ejecución</th>
@@ -49,6 +28,8 @@ inputs, salida esperada, contexto de ejecución
 | Descripción | Resultado esperado | Resultado obtenido | Estado |
 |-|-|-|-|
 | Guardar una simulación con `guardar: True` | Se generan los cálculos y retorno de `id_simulacion` | Se generó la id y persistió en la DB | Exitoso |
+
+inputs, salida esperada, contexto de ejecución
 
 #### Prueba Unitaria 2.5 --> HU06: Guardar simulación (Se revisa el caso contrario a la prueba 2, se añade por redundancia, ambas son útiles para ver lo mismo)
 
