@@ -49,10 +49,6 @@ Las pruebas unitarias se realizan en torno a 4 HU, y su parte "unitaria" da a en
 
 - Endpoint usado: http://localhost:4500/process
 
-| Descripción | Resultado esperado | Resultado obtenido | Estado |
-|----------|------|-------|--------|
-| Simula a un cliente que, por accidente, apretó "Enviar" sin adjuntar la foto del carnet | El backend sea capaz de atajar el problema a tiempo, rechazando la solicitud ordenadamente con un código 400 (Bad Request) | Respondió exitósamente respondiendo con un código 400 (Bad Request) | Exitoso |
-
 | Inputs | Salida esperada | Contexto de ejecución |
 |-|-|-|
 | Ninguna imagen | El backend sea capaz de atajar el problema a tiempo, rechazando la solicitud ordenadamente con un código 400 (Bad Request) | Simula a un cliente que, por accidente, apretó "Enviar" sin adjuntar la foto del carnet |
