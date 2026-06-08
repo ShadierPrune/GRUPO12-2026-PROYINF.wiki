@@ -47,7 +47,7 @@ En el HITO 3, se realizó la prueba unitaria número 4, la cuál revisaba cuando
 
 Ahora bien, ya que funcionaba correctamente simplemente se decidió añadir un nuevo criterio de aceptación para: 
 
-**Dado**: el cliente al enviar el formulario **Cuando** lo envía sin adjuntar su carnet **Entonces**: el sistema no le deja enviarlo (tira error). 
+- **Dado**: el cliente al enviar el formulario **Cuando** lo envía sin adjuntar su carnet **Entonces**: el sistema no le deja enviarlo (tira error). 
 
 # Iteración HU06:
 
