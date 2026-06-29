@@ -29,6 +29,11 @@ Los elementos trabajados para el **HITO 4** son los siguientes:
 * [Concerns y trade-offs](Concerns-y-trade-offs)
 * [Iteración HU](Iteracion-HU)
 
+Los elementos trabajados para el **HITO 5** son los siguientes:
+* [inspección con Sonarqube](inspección-con-Sonarqube)
+* [Pruebas con Jmeter](Pruebas-con-Jmeter)
+* [Reestimación HUs](Reestimación HUs)
+
 La documentación de las correcciones hechas a partir de observaciones previas se pueden ver en la siguiente pestaña:
 
 * [Recorrecciones 2](Recorrecciones-2)
