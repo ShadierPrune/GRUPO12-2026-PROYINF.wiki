@@ -20,26 +20,24 @@
 <li node="[object Object]"><strong>Resultado esperado</strong>: Response time &lt; 800ms</li>
 <li node="[object Object]"><strong>Razón</strong>: Endpoint real, genera IDs únicos, es la HU01 del proyecto</li>
 </ul>
-<h3><strong>PRUEBA 2: Crear Simulación Directa (POST) - API Pura</strong></h3>
-<ul>
-<li node="[object Object]"><strong>Tipo</strong>: Operación directa sin proxy</li>
-<li node="[object Object]"><strong>Endpoint</strong>: <code node="[object Object]">http://localhost:4000/api/v1/simulacion</code></li>
-<li node="[object Object]"><strong>Método</strong>: POST</li>
-<li node="[object Object]"><strong>Usuarios concurrentes</strong>: 30</li>
-<li node="[object Object]"><strong>Ramp-up</strong>: 10 segundos</li>
-<li node="[object Object]"><strong>Duración total</strong>: 30 segundos</li>
-<li node="[object Object]"><strong>Body (JSON)</strong>:
 
-```
-{
-  "monto": 500000,
-  "plazo": 24,
-  "taza": 5.2
-}
-```
-</li>
-<li node="[object Object]"><strong>Resultado esperado</strong>: Response time &lt; 500ms</li>
-<li node="[object Object]"><strong>Razón</strong>: Es más rápido (sin proxy), muestra performance pura del microservicio</li>
+### Consulta de Solicitudes (GET con filtros)
+- **Tipo**: Operación de lectura con lógica de negocio
+- **Endpoint**: ``http://localhost:3000/api/solicitudes``
+- **Método**: GET
+- **Usuarios concurrentes**: 75
+- **Ramp-up**: 10 segundos
+- **Duración total**: 30 segundos
+- **Query Parameters**: ``?estado=pendiente&limit=10``
+- **Resultado esperado**: Response time < 600ms
+- **Razón de esta prueba**:
+1. GET vs POST: Diferente tipo de operación
+2. Lectura de BD: Consulta datos, no crea
+3. Filtros: WHERE clause con parámetros
+4. Límite de resultados: Simula paginación
+5. Carga intermedia: 75 usuarios entre Prueba 1 (50) y Prueba 3 (100)
+6. Caso de uso real: Dashboard que lista solicitudes, múltiples usuarios consultando simultáneamente
+
 </ul>
 <h3><strong>PRUEBA 3: Login (POST) - Autenticación</strong></h3>
 <ul>
@@ -198,7 +196,7 @@ Los resultados se pueden ver en [/loadtests/reporte1_html/index.html](https://gi
 
 ## Conclusión Prueba 1: Creación de Simulación
 
-**Resultado: 100% de éxito - Objetivo alcanzado**
+**Resultado: 100% de éxito - Objetivo alcanzado**: Tiempo de respuesta promedio 17.78 ms, con el 100% de las respuestas menores 100 ms
 
 ### ¿Por qué funciona tan bien?
 
