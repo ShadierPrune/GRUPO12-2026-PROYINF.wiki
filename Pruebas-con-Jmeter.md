@@ -200,6 +200,9 @@ Los resultados se pueden ver en [/loadtests/reporte1_html/index.html](https://gi
 
 **Resultado: 100% de éxito - Objetivo alcanzado**: Tiempo de respuesta promedio 17.78 ms, con el 100% de las respuestas menores 100 ms
 
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/de916528-75b7-4ea1-b093-82491d58f26c" />
+
+
 ### ¿Por qué funciona tan bien?
 
 La API de simulación **no tiene dependencias externas críticas**:
