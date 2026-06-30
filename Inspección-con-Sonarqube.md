@@ -16,6 +16,19 @@ En SonarQube dice lo siguiente en relación a lo anterior (esto ocurre para 6 de
 
 Entonces se debería eliminar donde dice: **X-Powered-By** **Express**
 
+esto ocurre en:
+* api-simulacion/src/server.ts
+* auth-api/src/app.js
+* ocr-api/index.js
+* ocr-service/index.js
+* signer/src/app.js
+* src/app.js
+
+Y una forma de solucionarlo sería colocando está línea de código despues del `const app = express();`:
+
+`app.disable("x-powered-by");`
+
+y eso debería no mostrar lo usado en los headers. La implementación de esto se trabajará en [Mejoramiento de HUs](Mejoramiento-de-HUs)
 
 
 
