@@ -35,7 +35,7 @@ y eso debería no mostrar lo usado en los headers. La implementación de esto se
 
 ## Quality Issue 2
 
-En mantenibilidad 
+En mantenibilidad vemos 10 issues con un alto impacto, dentro de las cuales 9 corresponden al mismo error o problema: **Unexpected var, use let or const instead**
 
 
 
