@@ -35,6 +35,8 @@ y eso debería no mostrar lo usado en los headers. La implementación de esto se
 
 ## Quality Issue 2
 
+En mantenibilidad 
+
 
 
 
