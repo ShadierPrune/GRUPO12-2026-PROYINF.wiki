@@ -1,3 +1,5 @@
+**Tiempo empleado para diseño y ejecución de pruebas**: 3 horas
+
 <h3><strong>PRUEBA 1: Creación de Simulación (POST) - PRUEBA A EJECUTAR</strong></h3>
 <ul>
 <li node="[object Object]"><strong>Tipo</strong>: Operación de cálculo y generación de ID</li>
