@@ -21,7 +21,7 @@
 <li node="[object Object]"><strong>Razón</strong>: Endpoint real, genera IDs únicos, es la HU01 del proyecto</li>
 </ul>
 
-### Consulta de Solicitudes (GET con filtros)
+### PRUEBA 2: Consulta de Solicitudes (GET con filtros)
 - **Tipo**: Operación de lectura con lógica de negocio
 - **Endpoint**: ``http://localhost:3000/api/solicitudes``
 - **Método**: GET
