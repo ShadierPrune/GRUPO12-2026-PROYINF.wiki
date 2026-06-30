@@ -14,7 +14,7 @@ En SonarQube dice lo siguiente en relación a lo anterior (esto ocurre para 6 de
 
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/2b823851-ce44-474b-9944-9fcbdcdf1715" />
 
-Entonces se debería eliminar donde dice: *X-Powered-By Express*
+Entonces se debería eliminar donde dice: **X-Powered-By Express**
 
 
 
