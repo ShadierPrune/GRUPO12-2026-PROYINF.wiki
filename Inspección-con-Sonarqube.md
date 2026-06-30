@@ -39,6 +39,24 @@ En mantenibilidad vemos 10 issues con un alto impacto, dentro de las cuales 9 co
 
 <img width="1436" alt="image" src="https://github.com/user-attachments/assets/57cdac8b-9160-44ac-8a64-ac9f1ac34d45" />
 
+El cambio es bastante simple y sencillo, sería cambiar ciertas variables inicializadas con "var" por "let" o "const", siendo una forma más estándar de trabajar, pues si no se asignan de esa forma sería accesibles de forma global y trabajar de esa forma podría llegar a ser enredado. La importancia radica en que tenemos ese error 9 veces y además que podría llegar a ser cambiado fuera del entorno donde se planea ocupar y generar problemas. Se usará "let" principalmente y en casos de no cambiar sus valores "const".
+
+Esto ocurre en los siguientes archivos:
+* 1 api-simulacion/src/server.js   (línea 2)
+* 2 api-simulacion/src/server.js   (línea 4)
+* 3 api-simulacion/src/server.js   (línea 13)
+* 4 api-simulacion/src/server.js   (línea 18)
+* 5 api-simulacion/src/server.js   (línea 19)
+* 6 api-simulacion/src/server.js   (línea 21)
+* 7 api-simulacion/src/server.js   (línea 22)
+* 8 api-simulacion/src/server.js   (línea 29)
+* 9 api-simulacion/src/server.js   (línea 30)
+
+La implementación de esto se trabajará en [Mejoramiento de HUs](Mejoramiento-de-HUs)
+
+
+
+
 
 
 
