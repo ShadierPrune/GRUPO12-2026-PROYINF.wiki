@@ -31,6 +31,7 @@ Los elementos trabajados para el **HITO 4** son los siguientes:
 
 Los elementos trabajados para el **HITO 5** son los siguientes:
 * [Inspección con Sonarqube](Inspección-con-Sonarqube)
+* [Mejoramiento de HUs](Mejoramiento-de-HUs)
 * [Pruebas con Jmeter](Pruebas-con-Jmeter)
 * [Reestimación HUs](Reestimación-HUs)
 
