@@ -195,3 +195,29 @@ jmeter -g loadtests/resultados1.jtl -o loadtests/reporte1_html
 ```
 
 Los resultados se pueden ver en [/loadtests/reporte1_html/index.html](https://github.com/ShadierPrune/GRUPO12-2026-PROYINF/blob/main/loadtests/reporte1_html/index.html)
+
+## Conclusión Prueba 1: Creación de Simulación
+
+**Resultado: 100% de éxito - Objetivo alcanzado**
+
+### ¿Por qué funciona tan bien?
+
+La API de simulación **no tiene dependencias externas críticas**:
+
+1. **Cálculo puro sin I/O**: Solo operaciones aritméticas en memoria (tasas de interés, cuotas)
+2. **Microservicio stateless**: Cada request es independiente, sin contención de recursos
+3. **Payload pequeño**: Solo 3 parámetros JSON (monto, plazo, tasa)
+4. **Generación de ID eficiente**: `Math.random()` + timestamp es O(1)
+
+### Factores que contribuyen al éxito
+
+- **Node.js Event Loop**: Procesa requests no-bloqueantes eficientemente
+- **Express middleware**: Muy optimizado para aplicaciones simples
+- **Sin contención**: No hay locks de BD, no hay conexiones agotadas
+- **Carga manejable**: 50 usuarios concurrentes es bajo-moderado para este tipo de API
+
+### Implicaciones
+
+Este resultado **demuestra que la API es robusta para su caso de uso**. Si la lógica de negocio es más compleja en el futuro (calculos más complejos, uso de datos de la BD para calculos, etc), los tiempos de respuesta aumentarán y podrían no cumplir el objetivo.
+
+**Este es un buen punto de referencia (baseline)** para futuras optimizaciones.
