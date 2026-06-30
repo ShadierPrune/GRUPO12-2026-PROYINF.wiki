@@ -1,0 +1,1 @@
+El primer quality issue en el que nos centramos fue en los de seguridad, más específicamente en los cuales faltaba eliminar la versión usada, relacionada con la siguiente línea de código: `const app = express();`
