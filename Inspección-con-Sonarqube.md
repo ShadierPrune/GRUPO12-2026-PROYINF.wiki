@@ -12,7 +12,7 @@ Ejemplo de alguna de las issues que mencionan esto:
 
 En SonarQube dice lo siguiente en relación a lo anterior (esto ocurre para 6 de los 10 issues de seguridad): *"This framework implicitly discloses version information by default. Make sure it is safe here."* Y luego de investigarlo es que parece que al usar express, esto se añade a algún header, con su version y demás cosas, por lo que, alguna persona con malas intenciones podría recuperar aquel header que revela la versión y buscar vulnerabilidades específicas. Por lo tanto, se debería buscar solucionar esto para todas las instancias en las que se muestran.
 
-<img width="3000" height="600" alt="image" src="https://github.com/user-attachments/assets/2b823851-ce44-474b-9944-9fcbdcdf1715" />
+<img width="2000" height="500" alt="image" src="https://github.com/user-attachments/assets/2b823851-ce44-474b-9944-9fcbdcdf1715" />
 
 
 
