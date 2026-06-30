@@ -2,4 +2,6 @@
 
 Captura del resultado al realizar la evaluación, la evaluación seleccionada en este caso fue la "JS/TS & WEB", pues fue JavaScript y TypeScript con lo que se trabajó principalmente. Luego de ejecutar la revisión o inspección se muestran los resultados.
 
-Nosotros primero decidimos ignorar errores de mantenibilidad del tipo: en vez de usar "var" para declarar variables, usar "let" o "const", pues en este caso tenemos errores más importantes. 
+Nosotros primero decidimos centrarnos en los errores de seguridad.
+
+
