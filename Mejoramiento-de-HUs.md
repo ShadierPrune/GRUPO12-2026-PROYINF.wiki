@@ -40,7 +40,8 @@ Finalmente se muestra a continuación el estado inicial después de la primera e
 
 # ANTES
 <img width="1867" alt="EstadoGeneralPreCambios" src="https://github.com/user-attachments/assets/af9b0043-4a42-42dd-b5ff-f79521d40feb" />
-# Despues
+
+# DESPUES
 <img width="1868" alt="EstadoGeneralPostCambio" src="https://github.com/user-attachments/assets/1b10434e-74d3-46c9-b336-440c20792b55" />
 
 
