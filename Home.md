@@ -30,7 +30,7 @@ Los elementos trabajados para el **HITO 4** son los siguientes:
 * [Iteración HU](Iteracion-HU)
 
 Los elementos trabajados para el **HITO 5** son los siguientes:
-* [inspección con Sonarqube](inspección-con-Sonarqube)
+* [Inspección con Sonarqube](Inspección-con-Sonarqube)
 * [Pruebas con Jmeter](Pruebas-con-Jmeter)
 * [Reestimación HUs](Reestimación-HUs)
 
