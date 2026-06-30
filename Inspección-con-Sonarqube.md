@@ -6,5 +6,14 @@ Nosotros primero decidimos centrarnos en los errores de seguridad de los que ten
 
 `const app = express();`
 
+Ejemplo de alguna de las issues que mencionan esto:
+
+<img width="942" height="688" alt="image" src="https://github.com/user-attachments/assets/23209ea1-4ee7-4937-8eae-fd5ac6f970c2" />
+
+
+En SonarQube dice lo siguiente en relación a lo anterior (esto ocurre para 6 de los 10 issues de seguridad): "This framework implicitly discloses version information by default. Make sure it is safe here." Y luego de investigarlo es que parece que al usar express, esto se añade a algún header, con su version y demás cosas, por lo que, alguna persona con malas intenciones podría recuperar aquel header que revela la versión y buscar vulnerabilidades específicas.
+
+
+
 
 
