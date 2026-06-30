@@ -39,7 +39,7 @@
 6. Caso de uso real: Dashboard que lista solicitudes, múltiples usuarios consultando simultáneamente
 
 </ul>
-<h3><strong>PRUEBA 3: Login (POST) - Autenticación</strong></h3>
+<h3><strong>PRUEBA 3: Login (POST)</strong></h3>
 <ul>
 <li node="[object Object]"><strong>Tipo</strong>: Operación de autenticación crítica</li>
 <li node="[object Object]"><strong>Endpoint</strong>: <code node="[object Object]">http://localhost:4001/auth/login</code></li>
